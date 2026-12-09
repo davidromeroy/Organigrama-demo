@@ -6,9 +6,9 @@
    Header de filtros (#custom-filters)
    ========================================================================== */
 :root {
-  --color-primario: #0F766E;
-  --color-primario-hover: #0B5F58;
-  --color-primario-foco: rgba(15, 118, 110, 0.25);
+  --color-primario: #2563EB;
+  --color-primario-hover: #1D4ED8;
+  --color-primario-foco: rgba(37, 99, 235, 0.25);
   --color-texto-secundario: #555555;
   --color-borde: #dcdcdc;
   --radio-borde: 5px;
@@ -345,7 +345,7 @@ body {
   bottom: 70px;
   left: 50%;
   transform: translate(-50%, 0);
-  color: #0F766E;
+  color: #2563EB;
   font-size: 24px;
 }
 
@@ -368,7 +368,7 @@ body {
 
 .loader-spinner {
   border: 5px solid #f3f3f3;
-  border-top: 5px solid #0F766E;
+  border-top: 5px solid #2563EB;
   border-radius: 50%;
   width: 50px;
   height: 50px;
@@ -457,7 +457,7 @@ body {
   background-color: #e8f5e9 !important;
 }
 .boc-node.level-7 .boc-rect {
-  border-left: 5px solid #0F766E;
+  border-left: 5px solid #2563EB;
   background-color: #fff3e0 !important;
 }
 .boc-node.level-99 .boc-rect {
@@ -481,24 +481,24 @@ path.link[data-l-id*="sub-level"] {
   fill-opacity: 0.1;
 }
 [data-n-id="GRP_CORPORATIVO"] rect {
-  stroke: #2c3e50 !important;
-  fill: #2c3e50 !important;
+  stroke: #3B82F6 !important;
+  fill: #3B82F6 !important;
 }
 [data-n-id="GRP_TRANSPORTE"] rect {
-  stroke: #2980b9 !important;
-  fill: #2980b9 !important;
+  stroke: #06B6D4 !important;
+  fill: #06B6D4 !important;
 }
 [data-n-id="GRP_ALMACENAJE"] rect {
-  stroke: #8e44ad !important;
-  fill: #8e44ad !important;
+  stroke: #8B5CF6 !important;
+  fill: #8B5CF6 !important;
 }
 [data-n-id="GRP_ADUANAS"] rect {
-  stroke: #16a085 !important;
-  fill: #16a085 !important;
+  stroke: #10B981 !important;
+  fill: #10B981 !important;
 }
 [data-n-id="GRP_COMERCIAL"] rect {
-  stroke: #27ae60 !important;
-  fill: #27ae60 !important;
+  stroke: #F43F5E !important;
+  fill: #F43F5E !important;
 }
 
 /* ==========================================================================
@@ -647,7 +647,7 @@ path.link[data-l-id*="sub-level"] {
 
 /* Banner de Modo Foco */
 .focus-banner {
-  background: #0F766E;
+  background: #2563EB;
   color: white;
   text-align: center;
   padding: 8px 16px;
@@ -677,18 +677,18 @@ path.link[data-l-id*="sub-level"] {
 /* Resaltado del nodo encontrado por el buscador */
 @keyframes pulsoBuscador {
   0% {
-    filter: drop-shadow(0 0 5px #0F766E);
+    filter: drop-shadow(0 0 5px #2563EB);
   }
   50% {
-    filter: drop-shadow(0 0 25px #0F766E);
+    filter: drop-shadow(0 0 25px #2563EB);
   }
   100% {
-    filter: drop-shadow(0 0 5px #0F766E);
+    filter: drop-shadow(0 0 5px #2563EB);
   }
 }
 .nodo-destacado rect {
   animation: pulsoBuscador 2.2s infinite;
-  stroke: #0F766E !important;
+  stroke: #2563EB !important;
   stroke-width: 4px !important;
 }
 
@@ -714,7 +714,7 @@ path.link[data-l-id*="sub-level"] {
   width: 40px;
   height: 40px;
   border: 4px solid #f0d9c0;
-  border-top-color: #0F766E;
+  border-top-color: #2563EB;
   border-radius: 50%;
   animation: chartBusySpin 0.8s linear infinite;
 }
@@ -857,10 +857,10 @@ div.boc-filter[data-filter] {
         }
 
 /*  Estilo para el botón de IA */
-[data-boc-ai-button]:hover {background-color: #0F766E !important;} /* Nuevo color al pasar el mouse */
+[data-boc-ai-button]:hover {background-color: #2563EB !important;} /* Nuevo color al pasar el mouse */
 
 /*  Estilo para los botones flotantes */
-[data-control-id]:hover{background-color:#0F766E !important;} /* Nuevo color al pasar el mouse */
+[data-control-id]:hover{background-color:#2563EB !important;} /* Nuevo color al pasar el mouse */
 
 [data-n-id] rect:hover {
     filter: drop-shadow( 4px 5px 5px #aeaeae);
@@ -1079,7 +1079,7 @@ div.boc-node.level-6[data-n-id] {
   transition: background-color 0.15s;
 }
 .chart-controls-toggle:hover {
-  background-color: #0F766E !important;
+  background-color: #2563EB !important;
 }
 .chart-controls-toggle:hover svg path {
   stroke: #ffffff;

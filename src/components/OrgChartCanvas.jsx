@@ -446,7 +446,7 @@ export default class OrgChartCanvas extends Component {
           args.value = `
             <g data-export-omitir="conteo" transform="translate(${x}, ${y})">
               <g transform="translate(-15, 15)">
-                <circle r="25" fill="#0F766E" stroke="#ffffff" stroke-width="2"></circle>
+                <circle r="25" fill="#2563EB" stroke="#ffffff" stroke-width="2"></circle>
                 <text text-anchor="middle" y="5" fill="#ffffff" font-size="14px" font-weight="bold">${args.value}</text>
               </g>
             </g>`;
@@ -732,7 +732,7 @@ export default class OrgChartCanvas extends Component {
         args.defs +=
           '<linearGradient id="fichaGradient" x1="0%" y1="0%" x2="0%" y2="100%">' +
           '<stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1"/>' +
-          '<stop offset="100%" style="stop-color:#FFEFFF;stop-opacity:1"/>' +
+          '<stop offset="100%" style="stop-color:#F3F7FF;stop-opacity:1"/>' +
           "</linearGradient>";
       }
     });
@@ -899,7 +899,7 @@ export default class OrgChartCanvas extends Component {
           const by = grpNode.y;
           extra +=
             `<g data-export-omitir="conteo" transform="translate(${bx},${by})">` +
-            '<circle r="22" fill="#0F766E" stroke="#ffffff" stroke-width="2.5"/>' +
+            '<circle r="22" fill="#2563EB" stroke="#ffffff" stroke-width="2.5"/>' +
             `<text text-anchor="middle" dominant-baseline="central" fill="#ffffff" style="font-size:13px;font-weight:bold;">${count}</text>` +
             "</g>";
         }
