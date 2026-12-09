@@ -740,6 +740,10 @@ export default class OrgChartCanvas extends Component {
     // Líneas de reporte visual (_slinksManuales), inyectadas como SVG en el
     // evento render — nunca via chart.config.slinks (crashea en
     // _setPositions antes de que todos los nodos tengan posición).
+    // Desactivado: líneas roja (Gerente General) y verde (Presidente) hacia
+    // las cajas de línea de negocio. Para volver a dibujarlas, quitar el
+    // comentario de bloque.
+    /*
     this.chart.on("render", (sender, args) => {
       const slinks = this.props.slinks || [];
       if (slinks.length === 0) return;
@@ -858,6 +862,7 @@ export default class OrgChartCanvas extends Component {
       // de los nodos.
       args.content = svgLines + args.content;
     });
+    */
 
     // Minimizar/maximizar una línea de negocio: click en la caja colapsa el
     // subárbol a un badge con conteo + grid de mini-fotos. Solo tiene
