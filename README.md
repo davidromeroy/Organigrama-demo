@@ -82,7 +82,7 @@
   <li><strong>Filtro por línea de negocio</strong>, <strong>buscador</strong> por nombre o cargo y <strong>modo foco</strong>.</li>
   <li><strong>Ficha de detalle</strong> al hacer clic en una tarjeta.</li>
   <li><strong>Opciones</strong>: «Solo directivos» y «Ocultar nombres» (en cargo, para compartir el organigrama sin datos personales: el nombre se quita del archivo, no solo se esconde).</li>
-  <li><strong>Minimizar cajas</strong>: un clic en una caja de línea la reduce a unas fotos de su gente; otro clic la vuelve a abrir.</li>
+  <li><strong>Minimizar cajas</strong>: un clic en una caja de línea la reduce a unas fotos de su gente y el globo con el conteo; otro clic la vuelve a abrir.</li>
   <li><strong>Exportar</strong> a SVG (armado en el navegador, sin <code>foreignObject</code> y con las fotos incrustadas, pensado para abrirse en Illustrator), PDF y PNG.</li>
   <li><strong>Navegación</strong>: zoom, ajustar a la pantalla, expandir y colapsar todo, y flechas de desplazamiento cuando el árbol no cabe.</li>
 </ul>

@@ -893,7 +893,8 @@ export default class OrgChartCanvas extends Component {
         const grpNode = sender.getNode(groupId);
         if (!grpNode || !grpNode.min) return;
 
-        const count = grpNode.conteo;
+        // El conteo es un campo de los datos: getNode() solo trae el layout.
+        const count = (sender.get(groupId) || {}).conteo;
         if (count) {
           const bx = grpNode.x + grpNode.w;
           const by = grpNode.y;
