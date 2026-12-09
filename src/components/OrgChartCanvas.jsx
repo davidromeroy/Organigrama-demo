@@ -408,14 +408,25 @@ export default class OrgChartCanvas extends Component {
     this.chart = new OrgChart(this.divRef.current, chartConfig);
     window.__chart = this.chart;
 
+    // Si el contenedor todavía mide 0 cuando se llama load() (pasa en la
+    // primera carga en frío, antes de que se aplique el CSS), Balkan se salta
+    // ese dibujo y no llama al callback de load(); dibuja después, al tomar
+    // tamaño, y ahí publica "init". La post-carga pendiente corre entonces.
+    this._chartIniciado = false;
+    this._postCargaPendiente = null;
+    this.chart.onInit(() => {
+      this._chartIniciado = true;
+      const pendiente = this._postCargaPendiente;
+      this._postCargaPendiente = null;
+      if (pendiente) pendiente();
+    });
+
     // Ícono de lupa custom: el buscador nativo de Balkan (.boc-search) está
     // oculto por CSS por defecto — este botón lo alterna (toggle) y le pasa
-    // el foco al abrir, igual que en vanilla. Balkan monta su propia UI
-    // (menú de 3 rayas, input de búsqueda) de forma asíncrona — un solo
-    // setTimeout corto puede correr antes de que exista, dejando el ícono
-    // sin insertar; reintenta con backoff, mismo patrón que
-    // postCargaConReintento.
-    this._insertarIconoBusqueda(6);
+    // el foco al abrir. Se inserta en el callback de load() (loadTree y
+    // loadFocusTree),
+    // cuando Balkan ya montó su propia UI (menú de 3 rayas, input de
+    // búsqueda).
 
     // Buscador: centra y resalta sin recargar/reconstruir el árbol — mismo
     // patrón liviano que Modo Foco (chart.center + parentState:
@@ -1031,18 +1042,32 @@ export default class OrgChartCanvas extends Component {
     // collapsed:true que ya viene explícito en tree.finalArray puede quedar
     // ignorado para ids reales y estables (ej. después de "Expandir Todo").
     this.chart.load([]);
-    this.chart.load(tree.finalArray);
+    // La post-carga (expandir la cabeza de Corporativo, fit) corre cuando
+    // Balkan terminó de dibujar. Con un setTimeout fijo, en la primera carga
+    // en frío el dibujo todavía no estaba listo: fit() lanzaba una excepción
+    // y la capa de carga quedaba puesta para siempre.
+    this._cargarYLuego(tree.finalArray, (chart) => {
+      this._insertarIconoBusqueda(6);
+      postCargaConReintento(chart, { cabezaCorpId: tree.cabezaCorpId, corporativoExpandido }, 6, () =>
+        this.setState({ chartBusy: false }),
+      );
+    });
+  }
 
-    setTimeout(
-      () =>
-        postCargaConReintento(
-          this.chart,
-          { cabezaCorpId: tree.cabezaCorpId, corporativoExpandido },
-          6,
-          () => this.setState({ chartBusy: false }),
-        ),
-      10,
-    );
+  // chart.load() + lo que tiene que correr cuando Balkan terminó de dibujar:
+  // el callback de load() o, si ese dibujo se saltó, el evento "init" (ver
+  // createChart). Corre una sola vez y nunca sobre una instancia ya
+  // reemplazada.
+  _cargarYLuego(nodos, alTerminar) {
+    const chart = this.chart;
+    let hecho = false;
+    const unaVez = () => {
+      if (hecho || this.chart !== chart) return;
+      hecho = true;
+      alTerminar(chart);
+    };
+    if (!this._chartIniciado) this._postCargaPendiente = unaVez;
+    chart.load(nodos, unaVez);
   }
 
   // Modo Foco: sin collapse (se muestra el subárbol completo tal cual lo
@@ -1057,9 +1082,10 @@ export default class OrgChartCanvas extends Component {
     this.chart.config.expand = { nodes: tree.nodosAExpandir || [], allChildren: false };
     this.chart.config.collapse = null;
     this.chart.load([]);
-    this.chart.load(tree.finalArray);
-
-    setTimeout(() => this._intentarExpandirFoco(tree, focusNodeId, 6), 10);
+    this._cargarYLuego(tree.finalArray, () => {
+      this._insertarIconoBusqueda(6);
+      this._intentarExpandirFoco(tree, focusNodeId, 6);
+    });
   }
 
   // chart.getNode() lanza excepción (no devuelve null) si Balkan aún no
