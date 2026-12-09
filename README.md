@@ -129,7 +129,7 @@ npm run datos
 
 <h2>📄 Licencia de Balkan y créditos</h2>
 <ul>
-  <li>Usa el paquete público <code>@balkangraph/orgchart.js</code>, la <strong>versión de evaluación</strong> de Balkan: puede necesitar conexión a internet y tiene un límite de 200 nodos (con todo expandido, la demo usa 126). Para uso comercial hace falta una licencia de Balkan. Exportar a PDF y PNG pasa por el servidor de exportación de Balkan; el SVG se arma en el navegador.</li>
+  <li>Usa el paquete público <code>@balkangraph/orgchart.js</code>, la <strong>versión de evaluación</strong> de Balkan. Esa versión calcula la posición de las tarjetas en los servidores de Balkan: les manda solo ids, jerarquía y tamaños (no nombres ni cargos) y guarda la respuesta en el <code>localStorage</code> del navegador. Por eso necesita internet, la primera carga en un navegador nuevo es más lenta y tiene límites de uso: con 200 nodos, o tras muchas cargas seguidas, muestra «The trial has expired or 200 nodes limit was reached!». La demo usa 126 nodos con todo expandido. Para uso comercial hace falta una licencia de Balkan. Exportar a PDF y PNG pasa por el servidor de exportación de Balkan; el SVG se arma en el navegador.</li>
   <li>Avatares: estilo <a href="https://www.dicebear.com/styles/notionists/">Notionists</a> de Zoish, licencia CC0 1.0, generados con <a href="https://www.dicebear.com/">DiceBear</a> (MIT).</li>
   <li>Nombres, cargos y empresa: inventados para esta demo.</li>
 </ul>
