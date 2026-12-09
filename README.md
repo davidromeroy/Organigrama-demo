@@ -32,7 +32,9 @@ npm start          # http://localhost:3000
 ## Datos
 
 `scripts/generar-datos.mjs` genera `public/data/persona.json`,
-`public/data/cargo.json` y un avatar con iniciales por persona en `public/fotos/`.
+`public/data/cargo.json` y un avatar por persona en `public/fotos/`, dibujado con
+[DiceBear](https://www.dicebear.com/) al correr el script (la demo no llama a ningún
+servicio externo).
 Para cambiar la empresa, edita la lista `POSICIONES` del script y corre:
 
 ```bash
@@ -49,3 +51,9 @@ evaluación** de Balkan: puede mostrar avisos de evaluación, necesita conexión
 internet y tiene un límite de nodos. Para uso comercial hace falta una licencia
 de Balkan. Exportar a PDF y PNG pasa por el servidor de exportación de Balkan; el
 SVG se arma en el navegador.
+
+## Créditos
+
+- Avatares: estilo [Notionists](https://www.dicebear.com/styles/notionists/) de Zoish,
+  licencia CC0 1.0, generados con [DiceBear](https://www.dicebear.com/) (MIT).
+- Nombres, cargos y empresa: inventados para esta demo.

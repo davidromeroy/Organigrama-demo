@@ -1,12 +1,16 @@
 // Genera el dataset ficticio de la demo: public/data/persona.json,
-// public/data/cargo.json y un avatar SVG con iniciales por persona en
-// public/fotos/. Empresa, nombres y correos son inventados.
+// public/data/cargo.json y un avatar SVG por persona en public/fotos/.
+// Empresa, nombres y correos son inventados. Los avatares son del estilo
+// Notionists de DiceBear (CC0), generados acá mismo: la demo no llama a
+// ningún servicio externo.
 //
 //   node scripts/generar-datos.mjs
 
 import { mkdirSync, writeFileSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { createAvatar } from "@dicebear/core";
+import { notionists } from "@dicebear/collection";
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DOMINIO = "altamar.example";
@@ -85,21 +89,14 @@ const APELLIDOS = [
   "Vásconez", "Lozada", "Merino", "Aguirre", "Sarmiento", "Bermeo", "Ochoa", "Navas",
 ];
 
-const COLORES = ["#4E79A7", "#59A14F", "#E15759", "#B07AA1", "#F28E2B", "#76B7B2", "#9C755F", "#EDC948"];
+const FONDOS = ["c0e8e4", "d6e4f0", "e8dff0", "f3e3d3", "dcefd9", "f0dcdc"];
 
 function sinTildes(texto) {
   return texto.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
 
-function avatarSvg(nombre, apellido, color) {
-  const iniciales = `${nombre[0]}${apellido[0]}`;
-  return (
-    `<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">` +
-    `<rect width="120" height="120" fill="${color}"/>` +
-    `<text x="60" y="60" text-anchor="middle" dominant-baseline="central" ` +
-    `font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="600" fill="#fff">${iniciales}</text>` +
-    `</svg>`
-  );
+function avatarSvg(nombre, apellido, fondo) {
+  return createAvatar(notionists, { seed: `${nombre} ${apellido}`, backgroundColor: [fondo] }).toString();
 }
 
 const persona = [];
@@ -126,11 +123,11 @@ for (const [pos, reporta, puesto, nivel, depto, linea, plazas, vacantes] of POSI
   for (let i = 0; i < plazas - vacantes; i++) {
     const nombre = NOMBRES[indicePersona % NOMBRES.length];
     const apellido = APELLIDOS[(indicePersona * 7) % APELLIDOS.length];
-    const color = COLORES[indicePersona % COLORES.length];
+    const fondo = FONDOS[indicePersona % FONDOS.length];
     indicePersona++;
     const codigoEmpleado = String(siguienteEmpleado++);
     const foto = `fotos/${codigoEmpleado}.svg`;
-    writeFileSync(join(RAIZ, "public", foto), avatarSvg(nombre, apellido, color));
+    writeFileSync(join(RAIZ, "public", foto), avatarSvg(nombre, apellido, fondo));
 
     const empleado = {
       ...comunes,
