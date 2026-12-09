@@ -1,7 +1,7 @@
 # Organigrama interactivo — demo
 
 Organigrama de empresa en React sobre [Balkan OrgChart JS](https://balkan.app/OrgChartJS).
-Los datos son de una empresa **ficticia** (Altamar Logística S.A., 60 personas en
+Los datos son de una empresa **ficticia** (Altamar Logística S.A., 120 personas en
 6 niveles) y se sirven desde JSON locales: no hay backend ni base de datos.
 
 ## Qué hace

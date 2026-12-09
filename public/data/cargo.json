@@ -88,6 +88,35 @@
       ]
     },
     {
+      "codigoPosicion": "00060",
+      "codigoPosicionReporta": "00003",
+      "puesto": "RECEPCIONISTA",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "PRESIDENCIA",
+      "nombreLineaNegocio": "CORPORATIVO",
+      "nombreCentroCosto": "CORPORATIVO - PRESIDENCIA",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00060",
+          "codigoPosicionReporta": "00003",
+          "puesto": "RECEPCIONISTA",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "PRESIDENCIA",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - PRESIDENCIA",
+          "codigoEmpleado": "104",
+          "nombre": "Sebastián",
+          "apellido": "Coronel",
+          "vacante": "0",
+          "emailCorporativo": "sebastian.coronel@altamar.example",
+          "foto": "fotos/104.svg"
+        }
+      ]
+    },
+    {
       "codigoPosicion": "00004",
       "codigoPosicionReporta": "00001",
       "puesto": "ASESOR LEGAL",
@@ -107,12 +136,41 @@
           "nombreDepartamento": "LEGAL",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - LEGAL",
-          "codigoEmpleado": "104",
-          "nombre": "Sebastián",
-          "apellido": "Coronel",
+          "codigoEmpleado": "105",
+          "nombre": "Camila",
+          "apellido": "Sarmiento",
           "vacante": "0",
-          "emailCorporativo": "sebastian.coronel@altamar.example",
-          "foto": "fotos/104.svg"
+          "emailCorporativo": "camila.sarmiento@altamar.example",
+          "foto": "fotos/105.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00061",
+      "codigoPosicionReporta": "00004",
+      "puesto": "ASISTENTE LEGAL",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "LEGAL",
+      "nombreLineaNegocio": "CORPORATIVO",
+      "nombreCentroCosto": "CORPORATIVO - LEGAL",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00061",
+          "codigoPosicionReporta": "00004",
+          "puesto": "ASISTENTE LEGAL",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "LEGAL",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - LEGAL",
+          "codigoEmpleado": "106",
+          "nombre": "Diego",
+          "apellido": "Mejía",
+          "vacante": "0",
+          "emailCorporativo": "diego.mejia@altamar.example",
+          "foto": "fotos/106.svg"
         }
       ]
     },
@@ -136,12 +194,41 @@
           "nombreDepartamento": "AUDITORÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - AUDITORÍA",
-          "codigoEmpleado": "105",
-          "nombre": "Camila",
-          "apellido": "Sarmiento",
+          "codigoEmpleado": "107",
+          "nombre": "Paula",
+          "apellido": "Iturralde",
           "vacante": "0",
-          "emailCorporativo": "camila.sarmiento@altamar.example",
-          "foto": "fotos/105.svg"
+          "emailCorporativo": "paula.iturralde@altamar.example",
+          "foto": "fotos/107.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00062",
+      "codigoPosicionReporta": "00005",
+      "puesto": "ANALISTA DE AUDITORÍA",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "AUDITORÍA",
+      "nombreLineaNegocio": "CORPORATIVO",
+      "nombreCentroCosto": "CORPORATIVO - AUDITORÍA",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00062",
+          "codigoPosicionReporta": "00005",
+          "puesto": "ANALISTA DE AUDITORÍA",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "AUDITORÍA",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - AUDITORÍA",
+          "codigoEmpleado": "108",
+          "nombre": "Martín",
+          "apellido": "Cordero",
+          "vacante": "0",
+          "emailCorporativo": "martin.cordero@altamar.example",
+          "foto": "fotos/108.svg"
         }
       ]
     },
@@ -165,12 +252,12 @@
           "nombreDepartamento": "FINANZAS",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - FINANZAS",
-          "codigoEmpleado": "106",
-          "nombre": "Diego",
-          "apellido": "Salvador",
+          "codigoEmpleado": "109",
+          "nombre": "Daniela",
+          "apellido": "Villacís",
           "vacante": "0",
-          "emailCorporativo": "diego.salvador@altamar.example",
-          "foto": "fotos/106.svg"
+          "emailCorporativo": "daniela.villacis@altamar.example",
+          "foto": "fotos/109.svg"
         }
       ]
     },
@@ -194,12 +281,12 @@
           "nombreDepartamento": "CONTABILIDAD",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - CONTABILIDAD",
-          "codigoEmpleado": "107",
-          "nombre": "Paula",
-          "apellido": "Montalvo",
+          "codigoEmpleado": "110",
+          "nombre": "Gabriel",
+          "apellido": "Arteaga",
           "vacante": "0",
-          "emailCorporativo": "paula.montalvo@altamar.example",
-          "foto": "fotos/107.svg"
+          "emailCorporativo": "gabriel.arteaga@altamar.example",
+          "foto": "fotos/110.svg"
         }
       ]
     },
@@ -223,12 +310,12 @@
           "nombreDepartamento": "CONTABILIDAD",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - CONTABILIDAD",
-          "codigoEmpleado": "108",
-          "nombre": "Martín",
-          "apellido": "Maldonado",
+          "codigoEmpleado": "111",
+          "nombre": "Sofía",
+          "apellido": "Jaramillo",
           "vacante": "0",
-          "emailCorporativo": "martin.maldonado@altamar.example",
-          "foto": "fotos/108.svg"
+          "emailCorporativo": "sofia.jaramillo@altamar.example",
+          "foto": "fotos/111.svg"
         },
         {
           "codigoPosicion": "00008",
@@ -238,12 +325,56 @@
           "nombreDepartamento": "CONTABILIDAD",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - CONTABILIDAD",
-          "codigoEmpleado": "109",
-          "nombre": "Daniela",
-          "apellido": "Vásconez",
+          "codigoEmpleado": "112",
+          "nombre": "Nicolás",
+          "apellido": "Bermeo",
           "vacante": "0",
-          "emailCorporativo": "daniela.vasconez@altamar.example",
-          "foto": "fotos/109.svg"
+          "emailCorporativo": "nicolas.bermeo@altamar.example",
+          "foto": "fotos/112.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00063",
+      "codigoPosicionReporta": "00007",
+      "puesto": "ASISTENTE CONTABLE",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "CONTABILIDAD",
+      "nombreLineaNegocio": "CORPORATIVO",
+      "nombreCentroCosto": "CORPORATIVO - CONTABILIDAD",
+      "esVacante": "0",
+      "totalPlazas": "2",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00063",
+          "codigoPosicionReporta": "00007",
+          "puesto": "ASISTENTE CONTABLE",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CONTABILIDAD",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - CONTABILIDAD",
+          "codigoEmpleado": "113",
+          "nombre": "Isabel",
+          "apellido": "Carrión",
+          "vacante": "0",
+          "emailCorporativo": "isabel.carrion@altamar.example",
+          "foto": "fotos/113.svg"
+        },
+        {
+          "codigoPosicion": "00063",
+          "codigoPosicionReporta": "00007",
+          "puesto": "ASISTENTE CONTABLE",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CONTABILIDAD",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - CONTABILIDAD",
+          "codigoEmpleado": "114",
+          "nombre": "Tomás",
+          "apellido": "Chiriboga",
+          "vacante": "0",
+          "emailCorporativo": "tomas.chiriboga@altamar.example",
+          "foto": "fotos/114.svg"
         }
       ]
     },
@@ -267,12 +398,41 @@
           "nombreDepartamento": "TESORERÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TESORERÍA",
-          "codigoEmpleado": "110",
-          "nombre": "Gabriel",
-          "apellido": "Navas",
+          "codigoEmpleado": "115",
+          "nombre": "Renata",
+          "apellido": "Pazmiño",
           "vacante": "0",
-          "emailCorporativo": "gabriel.navas@altamar.example",
-          "foto": "fotos/110.svg"
+          "emailCorporativo": "renata.pazmino@altamar.example",
+          "foto": "fotos/115.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00064",
+      "codigoPosicionReporta": "00009",
+      "puesto": "ANALISTA DE TESORERÍA",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "TESORERÍA",
+      "nombreLineaNegocio": "CORPORATIVO",
+      "nombreCentroCosto": "CORPORATIVO - TESORERÍA",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00064",
+          "codigoPosicionReporta": "00009",
+          "puesto": "ANALISTA DE TESORERÍA",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "TESORERÍA",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - TESORERÍA",
+          "codigoEmpleado": "116",
+          "nombre": "Emilio",
+          "apellido": "Encalada",
+          "vacante": "0",
+          "emailCorporativo": "emilio.encalada@altamar.example",
+          "foto": "fotos/116.svg"
         }
       ]
     },
@@ -296,12 +456,12 @@
           "nombreDepartamento": "COMPRAS",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - COMPRAS",
-          "codigoEmpleado": "111",
-          "nombre": "Sofía",
-          "apellido": "Larrea",
+          "codigoEmpleado": "117",
+          "nombre": "Carolina",
+          "apellido": "Guerrero",
           "vacante": "0",
-          "emailCorporativo": "sofia.larrea@altamar.example",
-          "foto": "fotos/111.svg"
+          "emailCorporativo": "carolina.guerrero@altamar.example",
+          "foto": "fotos/117.svg"
         }
       ]
     },
@@ -325,12 +485,12 @@
           "nombreDepartamento": "COMPRAS",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - COMPRAS",
-          "codigoEmpleado": "112",
-          "nombre": "Nicolás",
-          "apellido": "Espinel",
+          "codigoEmpleado": "118",
+          "nombre": "Joaquín",
+          "apellido": "Peralta",
           "vacante": "0",
-          "emailCorporativo": "nicolas.espinel@altamar.example",
-          "foto": "fotos/112.svg"
+          "emailCorporativo": "joaquin.peralta@altamar.example",
+          "foto": "fotos/118.svg"
         }
       ]
     },
@@ -354,12 +514,12 @@
           "nombreDepartamento": "TALENTO HUMANO",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TALENTO HUMANO",
-          "codigoEmpleado": "113",
-          "nombre": "Isabel",
-          "apellido": "Viteri",
+          "codigoEmpleado": "119",
+          "nombre": "Mariana",
+          "apellido": "Ochoa",
           "vacante": "0",
-          "emailCorporativo": "isabel.viteri@altamar.example",
-          "foto": "fotos/113.svg"
+          "emailCorporativo": "mariana.ochoa@altamar.example",
+          "foto": "fotos/119.svg"
         }
       ]
     },
@@ -383,12 +543,12 @@
           "nombreDepartamento": "TALENTO HUMANO",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TALENTO HUMANO",
-          "codigoEmpleado": "114",
-          "nombre": "Tomás",
-          "apellido": "Aguirre",
+          "codigoEmpleado": "120",
+          "nombre": "Felipe",
+          "apellido": "Paredes",
           "vacante": "0",
-          "emailCorporativo": "tomas.aguirre@altamar.example",
-          "foto": "fotos/114.svg"
+          "emailCorporativo": "felipe.paredes@altamar.example",
+          "foto": "fotos/120.svg"
         }
       ]
     },
@@ -404,6 +564,64 @@
       "totalPlazas": "1",
       "plazasVacantes": "1",
       "Empleado": []
+    },
+    {
+      "codigoPosicion": "00065",
+      "codigoPosicionReporta": "00012",
+      "puesto": "ANALISTA DE CAPACITACIÓN",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "TALENTO HUMANO",
+      "nombreLineaNegocio": "CORPORATIVO",
+      "nombreCentroCosto": "CORPORATIVO - TALENTO HUMANO",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00065",
+          "codigoPosicionReporta": "00012",
+          "puesto": "ANALISTA DE CAPACITACIÓN",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "TALENTO HUMANO",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - TALENTO HUMANO",
+          "codigoEmpleado": "121",
+          "nombre": "Natalia",
+          "apellido": "Villavicencio",
+          "vacante": "0",
+          "emailCorporativo": "natalia.villavicencio@altamar.example",
+          "foto": "fotos/121.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00066",
+      "codigoPosicionReporta": "00012",
+      "puesto": "MÉDICO OCUPACIONAL",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "TALENTO HUMANO",
+      "nombreLineaNegocio": "CORPORATIVO",
+      "nombreCentroCosto": "CORPORATIVO - TALENTO HUMANO",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00066",
+          "codigoPosicionReporta": "00012",
+          "puesto": "MÉDICO OCUPACIONAL",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "TALENTO HUMANO",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - TALENTO HUMANO",
+          "codigoEmpleado": "122",
+          "nombre": "Esteban",
+          "apellido": "Salvador",
+          "vacante": "0",
+          "emailCorporativo": "esteban.salvador@altamar.example",
+          "foto": "fotos/122.svg"
+        }
+      ]
     },
     {
       "codigoPosicion": "00015",
@@ -425,12 +643,12 @@
           "nombreDepartamento": "TECNOLOGÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
-          "codigoEmpleado": "115",
-          "nombre": "Renata",
-          "apellido": "Pazmiño",
+          "codigoEmpleado": "123",
+          "nombre": "Andrea",
+          "apellido": "Montalvo",
           "vacante": "0",
-          "emailCorporativo": "renata.pazmino@altamar.example",
-          "foto": "fotos/115.svg"
+          "emailCorporativo": "andrea.montalvo@altamar.example",
+          "foto": "fotos/123.svg"
         }
       ]
     },
@@ -454,12 +672,12 @@
           "nombreDepartamento": "TECNOLOGÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
-          "codigoEmpleado": "116",
-          "nombre": "Emilio",
-          "apellido": "Encalada",
+          "codigoEmpleado": "124",
+          "nombre": "Rafael",
+          "apellido": "Maldonado",
           "vacante": "0",
-          "emailCorporativo": "emilio.encalada@altamar.example",
-          "foto": "fotos/116.svg"
+          "emailCorporativo": "rafael.maldonado@altamar.example",
+          "foto": "fotos/124.svg"
         }
       ]
     },
@@ -472,7 +690,7 @@
       "nombreLineaNegocio": "CORPORATIVO",
       "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
       "esVacante": "0",
-      "totalPlazas": "3",
+      "totalPlazas": "4",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -483,12 +701,12 @@
           "nombreDepartamento": "TECNOLOGÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
-          "codigoEmpleado": "117",
-          "nombre": "Carolina",
-          "apellido": "Guerrero",
+          "codigoEmpleado": "125",
+          "nombre": "Fernanda",
+          "apellido": "Vásconez",
           "vacante": "0",
-          "emailCorporativo": "carolina.guerrero@altamar.example",
-          "foto": "fotos/117.svg"
+          "emailCorporativo": "fernanda.vasconez@altamar.example",
+          "foto": "fotos/125.svg"
         },
         {
           "codigoPosicion": "00017",
@@ -498,12 +716,12 @@
           "nombreDepartamento": "TECNOLOGÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
-          "codigoEmpleado": "118",
-          "nombre": "Joaquín",
-          "apellido": "Peralta",
+          "codigoEmpleado": "126",
+          "nombre": "Ignacio",
+          "apellido": "Navas",
           "vacante": "0",
-          "emailCorporativo": "joaquin.peralta@altamar.example",
-          "foto": "fotos/118.svg"
+          "emailCorporativo": "ignacio.navas@altamar.example",
+          "foto": "fotos/126.svg"
         },
         {
           "codigoPosicion": "00017",
@@ -513,12 +731,71 @@
           "nombreDepartamento": "TECNOLOGÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
-          "codigoEmpleado": "119",
-          "nombre": "Mariana",
-          "apellido": "Ochoa",
+          "codigoEmpleado": "127",
+          "nombre": "Verónica",
+          "apellido": "Rivadeneira",
           "vacante": "0",
-          "emailCorporativo": "mariana.ochoa@altamar.example",
-          "foto": "fotos/119.svg"
+          "emailCorporativo": "veronica.rivadeneira@altamar.example",
+          "foto": "fotos/127.svg"
+        },
+        {
+          "codigoPosicion": "00017",
+          "codigoPosicionReporta": "00016",
+          "puesto": "DESARROLLADOR DE SOFTWARE",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "TECNOLOGÍA",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
+          "codigoEmpleado": "128",
+          "nombre": "Rodrigo",
+          "apellido": "Granda",
+          "vacante": "0",
+          "emailCorporativo": "rodrigo.granda@altamar.example",
+          "foto": "fotos/128.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00067",
+      "codigoPosicionReporta": "00016",
+      "puesto": "ANALISTA DE DATOS",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "TECNOLOGÍA",
+      "nombreLineaNegocio": "CORPORATIVO",
+      "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
+      "esVacante": "0",
+      "totalPlazas": "2",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00067",
+          "codigoPosicionReporta": "00016",
+          "puesto": "ANALISTA DE DATOS",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "TECNOLOGÍA",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
+          "codigoEmpleado": "129",
+          "nombre": "Patricia",
+          "apellido": "Benítez",
+          "vacante": "0",
+          "emailCorporativo": "patricia.benitez@altamar.example",
+          "foto": "fotos/129.svg"
+        },
+        {
+          "codigoPosicion": "00067",
+          "codigoPosicionReporta": "00016",
+          "puesto": "ANALISTA DE DATOS",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "TECNOLOGÍA",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
+          "codigoEmpleado": "130",
+          "nombre": "Hugo",
+          "apellido": "Robalino",
+          "vacante": "0",
+          "emailCorporativo": "hugo.robalino@altamar.example",
+          "foto": "fotos/130.svg"
         }
       ]
     },
@@ -542,12 +819,12 @@
           "nombreDepartamento": "TECNOLOGÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
-          "codigoEmpleado": "120",
-          "nombre": "Felipe",
-          "apellido": "Ordóñez",
+          "codigoEmpleado": "131",
+          "nombre": "Gabriela",
+          "apellido": "Proaño",
           "vacante": "0",
-          "emailCorporativo": "felipe.ordonez@altamar.example",
-          "foto": "fotos/120.svg"
+          "emailCorporativo": "gabriela.proano@altamar.example",
+          "foto": "fotos/131.svg"
         }
       ]
     },
@@ -560,7 +837,7 @@
       "nombreLineaNegocio": "CORPORATIVO",
       "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
       "esVacante": "0",
-      "totalPlazas": "2",
+      "totalPlazas": "3",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -571,12 +848,12 @@
           "nombreDepartamento": "TECNOLOGÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
-          "codigoEmpleado": "121",
-          "nombre": "Natalia",
-          "apellido": "Cevallos",
+          "codigoEmpleado": "132",
+          "nombre": "Iván",
+          "apellido": "Lozada",
           "vacante": "0",
-          "emailCorporativo": "natalia.cevallos@altamar.example",
-          "foto": "fotos/121.svg"
+          "emailCorporativo": "ivan.lozada@altamar.example",
+          "foto": "fotos/132.svg"
         },
         {
           "codigoPosicion": "00019",
@@ -586,14 +863,42 @@
           "nombreDepartamento": "TECNOLOGÍA",
           "nombreLineaNegocio": "CORPORATIVO",
           "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
-          "codigoEmpleado": "122",
-          "nombre": "Esteban",
-          "apellido": "Andrade",
+          "codigoEmpleado": "133",
+          "nombre": "Lorena",
+          "apellido": "Calderón",
           "vacante": "0",
-          "emailCorporativo": "esteban.andrade@altamar.example",
-          "foto": "fotos/122.svg"
+          "emailCorporativo": "lorena.calderon@altamar.example",
+          "foto": "fotos/133.svg"
+        },
+        {
+          "codigoPosicion": "00019",
+          "codigoPosicionReporta": "00018",
+          "puesto": "TÉCNICO DE SOPORTE",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "TECNOLOGÍA",
+          "nombreLineaNegocio": "CORPORATIVO",
+          "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
+          "codigoEmpleado": "134",
+          "nombre": "Bruno",
+          "apellido": "Montesdeoca",
+          "vacante": "0",
+          "emailCorporativo": "bruno.montesdeoca@altamar.example",
+          "foto": "fotos/134.svg"
         }
       ]
+    },
+    {
+      "codigoPosicion": "00068",
+      "codigoPosicionReporta": "00018",
+      "puesto": "ANALISTA DE SEGURIDAD INFORMÁTICA",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "TECNOLOGÍA",
+      "nombreLineaNegocio": "CORPORATIVO",
+      "nombreCentroCosto": "CORPORATIVO - TECNOLOGÍA",
+      "esVacante": "1",
+      "totalPlazas": "1",
+      "plazasVacantes": "1",
+      "Empleado": []
     },
     {
       "codigoPosicion": "00020",
@@ -615,12 +920,12 @@
           "nombreDepartamento": "TRANSPORTE",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - TRANSPORTE",
-          "codigoEmpleado": "123",
-          "nombre": "Andrea",
-          "apellido": "Merino",
+          "codigoEmpleado": "135",
+          "nombre": "Ximena",
+          "apellido": "Torres",
           "vacante": "0",
-          "emailCorporativo": "andrea.merino@altamar.example",
-          "foto": "fotos/123.svg"
+          "emailCorporativo": "ximena.torres@altamar.example",
+          "foto": "fotos/135.svg"
         }
       ]
     },
@@ -644,12 +949,12 @@
           "nombreDepartamento": "FLOTA",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - FLOTA",
-          "codigoEmpleado": "124",
-          "nombre": "Rafael",
-          "apellido": "Cordero",
+          "codigoEmpleado": "136",
+          "nombre": "Fabián",
+          "apellido": "Ordóñez",
           "vacante": "0",
-          "emailCorporativo": "rafael.cordero@altamar.example",
-          "foto": "fotos/124.svg"
+          "emailCorporativo": "fabian.ordonez@altamar.example",
+          "foto": "fotos/136.svg"
         }
       ]
     },
@@ -662,7 +967,7 @@
       "nombreLineaNegocio": "TRANSPORTE",
       "nombreCentroCosto": "TRANSPORTE - FLOTA",
       "esVacante": "0",
-      "totalPlazas": "1",
+      "totalPlazas": "2",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -673,12 +978,27 @@
           "nombreDepartamento": "FLOTA",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - FLOTA",
-          "codigoEmpleado": "125",
-          "nombre": "Fernanda",
-          "apellido": "Villacís",
+          "codigoEmpleado": "137",
+          "nombre": "Mónica",
+          "apellido": "Cevallos",
           "vacante": "0",
-          "emailCorporativo": "fernanda.villacis@altamar.example",
-          "foto": "fotos/125.svg"
+          "emailCorporativo": "monica.cevallos@altamar.example",
+          "foto": "fotos/137.svg"
+        },
+        {
+          "codigoPosicion": "00022",
+          "codigoPosicionReporta": "00021",
+          "puesto": "COORDINADOR DE RUTAS",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "FLOTA",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - FLOTA",
+          "codigoEmpleado": "138",
+          "nombre": "Álvaro",
+          "apellido": "Andrade",
+          "vacante": "0",
+          "emailCorporativo": "alvaro.andrade@altamar.example",
+          "foto": "fotos/138.svg"
         }
       ]
     },
@@ -702,12 +1022,12 @@
           "nombreDepartamento": "FLOTA",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - FLOTA",
-          "codigoEmpleado": "126",
-          "nombre": "Ignacio",
-          "apellido": "Arteaga",
+          "codigoEmpleado": "139",
+          "nombre": "Elena",
+          "apellido": "Merino",
           "vacante": "0",
-          "emailCorporativo": "ignacio.arteaga@altamar.example",
-          "foto": "fotos/126.svg"
+          "emailCorporativo": "elena.merino@altamar.example",
+          "foto": "fotos/139.svg"
         }
       ]
     },
@@ -720,7 +1040,7 @@
       "nombreLineaNegocio": "TRANSPORTE",
       "nombreCentroCosto": "TRANSPORTE - FLOTA",
       "esVacante": "0",
-      "totalPlazas": "4",
+      "totalPlazas": "8",
       "plazasVacantes": "1",
       "Empleado": [
         {
@@ -731,12 +1051,12 @@
           "nombreDepartamento": "FLOTA",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - FLOTA",
-          "codigoEmpleado": "127",
-          "nombre": "Verónica",
-          "apellido": "Jaramillo",
+          "codigoEmpleado": "140",
+          "nombre": "Cristian",
+          "apellido": "Moncayo",
           "vacante": "0",
-          "emailCorporativo": "veronica.jaramillo@altamar.example",
-          "foto": "fotos/127.svg"
+          "emailCorporativo": "cristian.moncayo@altamar.example",
+          "foto": "fotos/140.svg"
         },
         {
           "codigoPosicion": "00024",
@@ -746,12 +1066,12 @@
           "nombreDepartamento": "FLOTA",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - FLOTA",
-          "codigoEmpleado": "128",
-          "nombre": "Rodrigo",
-          "apellido": "Bermeo",
+          "codigoEmpleado": "141",
+          "nombre": "Silvia",
+          "apellido": "Cueva",
           "vacante": "0",
-          "emailCorporativo": "rodrigo.bermeo@altamar.example",
-          "foto": "fotos/128.svg"
+          "emailCorporativo": "silvia.cueva@altamar.example",
+          "foto": "fotos/141.svg"
         },
         {
           "codigoPosicion": "00024",
@@ -761,12 +1081,145 @@
           "nombreDepartamento": "FLOTA",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - FLOTA",
-          "codigoEmpleado": "129",
-          "nombre": "Patricia",
-          "apellido": "Benítez",
+          "codigoEmpleado": "142",
+          "nombre": "Marco",
+          "apellido": "Romo",
           "vacante": "0",
-          "emailCorporativo": "patricia.benitez@altamar.example",
-          "foto": "fotos/129.svg"
+          "emailCorporativo": "marco.romo@altamar.example",
+          "foto": "fotos/142.svg"
+        },
+        {
+          "codigoPosicion": "00024",
+          "codigoPosicionReporta": "00023",
+          "puesto": "CONDUCTOR",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "FLOTA",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - FLOTA",
+          "codigoEmpleado": "143",
+          "nombre": "Adriana",
+          "apellido": "Larrea",
+          "vacante": "0",
+          "emailCorporativo": "adriana.larrea@altamar.example",
+          "foto": "fotos/143.svg"
+        },
+        {
+          "codigoPosicion": "00024",
+          "codigoPosicionReporta": "00023",
+          "puesto": "CONDUCTOR",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "FLOTA",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - FLOTA",
+          "codigoEmpleado": "144",
+          "nombre": "Pablo",
+          "apellido": "Espinel",
+          "vacante": "0",
+          "emailCorporativo": "pablo.espinel@altamar.example",
+          "foto": "fotos/144.svg"
+        },
+        {
+          "codigoPosicion": "00024",
+          "codigoPosicionReporta": "00023",
+          "puesto": "CONDUCTOR",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "FLOTA",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - FLOTA",
+          "codigoEmpleado": "145",
+          "nombre": "Julia",
+          "apellido": "Viteri",
+          "vacante": "0",
+          "emailCorporativo": "julia.viteri@altamar.example",
+          "foto": "fotos/145.svg"
+        },
+        {
+          "codigoPosicion": "00024",
+          "codigoPosicionReporta": "00023",
+          "puesto": "CONDUCTOR",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "FLOTA",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - FLOTA",
+          "codigoEmpleado": "146",
+          "nombre": "Héctor",
+          "apellido": "Aguirre",
+          "vacante": "0",
+          "emailCorporativo": "hector.aguirre@altamar.example",
+          "foto": "fotos/146.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00070",
+      "codigoPosicionReporta": "00021",
+      "puesto": "COORDINADOR DE DESPACHO",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "FLOTA",
+      "nombreLineaNegocio": "TRANSPORTE",
+      "nombreCentroCosto": "TRANSPORTE - FLOTA",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00070",
+          "codigoPosicionReporta": "00021",
+          "puesto": "COORDINADOR DE DESPACHO",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "FLOTA",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - FLOTA",
+          "codigoEmpleado": "147",
+          "nombre": "Karla",
+          "apellido": "Salazar",
+          "vacante": "0",
+          "emailCorporativo": "karla.salazar@altamar.example",
+          "foto": "fotos/147.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00071",
+      "codigoPosicionReporta": "00070",
+      "puesto": "AUXILIAR DE DESPACHO",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "FLOTA",
+      "nombreLineaNegocio": "TRANSPORTE",
+      "nombreCentroCosto": "TRANSPORTE - FLOTA",
+      "esVacante": "0",
+      "totalPlazas": "2",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00071",
+          "codigoPosicionReporta": "00070",
+          "puesto": "AUXILIAR DE DESPACHO",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "FLOTA",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - FLOTA",
+          "codigoEmpleado": "148",
+          "nombre": "Simón",
+          "apellido": "Bustamante",
+          "vacante": "0",
+          "emailCorporativo": "simon.bustamante@altamar.example",
+          "foto": "fotos/148.svg"
+        },
+        {
+          "codigoPosicion": "00071",
+          "codigoPosicionReporta": "00070",
+          "puesto": "AUXILIAR DE DESPACHO",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "FLOTA",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - FLOTA",
+          "codigoEmpleado": "149",
+          "nombre": "Rocío",
+          "apellido": "Valdivieso",
+          "vacante": "0",
+          "emailCorporativo": "rocio.valdivieso@altamar.example",
+          "foto": "fotos/149.svg"
         }
       ]
     },
@@ -790,12 +1243,12 @@
           "nombreDepartamento": "MANTENIMIENTO",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - MANTENIMIENTO",
-          "codigoEmpleado": "130",
-          "nombre": "Hugo",
-          "apellido": "Robalino",
+          "codigoEmpleado": "150",
+          "nombre": "Leonardo",
+          "apellido": "Zambrano",
           "vacante": "0",
-          "emailCorporativo": "hugo.robalino@altamar.example",
-          "foto": "fotos/130.svg"
+          "emailCorporativo": "leonardo.zambrano@altamar.example",
+          "foto": "fotos/150.svg"
         }
       ]
     },
@@ -808,7 +1261,7 @@
       "nombreLineaNegocio": "TRANSPORTE",
       "nombreCentroCosto": "TRANSPORTE - MANTENIMIENTO",
       "esVacante": "0",
-      "totalPlazas": "2",
+      "totalPlazas": "4",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -819,12 +1272,12 @@
           "nombreDepartamento": "MANTENIMIENTO",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - MANTENIMIENTO",
-          "codigoEmpleado": "131",
-          "nombre": "Gabriela",
-          "apellido": "Proaño",
+          "codigoEmpleado": "151",
+          "nombre": "Inés",
+          "apellido": "Tapia",
           "vacante": "0",
-          "emailCorporativo": "gabriela.proano@altamar.example",
-          "foto": "fotos/131.svg"
+          "emailCorporativo": "ines.tapia@altamar.example",
+          "foto": "fotos/151.svg"
         },
         {
           "codigoPosicion": "00026",
@@ -834,12 +1287,86 @@
           "nombreDepartamento": "MANTENIMIENTO",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - MANTENIMIENTO",
-          "codigoEmpleado": "132",
-          "nombre": "Iván",
-          "apellido": "Lozada",
+          "codigoEmpleado": "152",
+          "nombre": "Óscar",
+          "apellido": "Coronel",
           "vacante": "0",
-          "emailCorporativo": "ivan.lozada@altamar.example",
-          "foto": "fotos/132.svg"
+          "emailCorporativo": "oscar.coronel@altamar.example",
+          "foto": "fotos/152.svg"
+        },
+        {
+          "codigoPosicion": "00026",
+          "codigoPosicionReporta": "00025",
+          "puesto": "MECÁNICO",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "MANTENIMIENTO",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - MANTENIMIENTO",
+          "codigoEmpleado": "153",
+          "nombre": "Pilar",
+          "apellido": "Sarmiento",
+          "vacante": "0",
+          "emailCorporativo": "pilar.sarmiento@altamar.example",
+          "foto": "fotos/153.svg"
+        },
+        {
+          "codigoPosicion": "00026",
+          "codigoPosicionReporta": "00025",
+          "puesto": "MECÁNICO",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "MANTENIMIENTO",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - MANTENIMIENTO",
+          "codigoEmpleado": "154",
+          "nombre": "Gonzalo",
+          "apellido": "Mejía",
+          "vacante": "0",
+          "emailCorporativo": "gonzalo.mejia@altamar.example",
+          "foto": "fotos/154.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00072",
+      "codigoPosicionReporta": "00025",
+      "puesto": "AYUDANTE DE MECÁNICA",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "MANTENIMIENTO",
+      "nombreLineaNegocio": "TRANSPORTE",
+      "nombreCentroCosto": "TRANSPORTE - MANTENIMIENTO",
+      "esVacante": "0",
+      "totalPlazas": "2",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00072",
+          "codigoPosicionReporta": "00025",
+          "puesto": "AYUDANTE DE MECÁNICA",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "MANTENIMIENTO",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - MANTENIMIENTO",
+          "codigoEmpleado": "155",
+          "nombre": "Diana",
+          "apellido": "Iturralde",
+          "vacante": "0",
+          "emailCorporativo": "diana.iturralde@altamar.example",
+          "foto": "fotos/155.svg"
+        },
+        {
+          "codigoPosicion": "00072",
+          "codigoPosicionReporta": "00025",
+          "puesto": "AYUDANTE DE MECÁNICA",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "MANTENIMIENTO",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - MANTENIMIENTO",
+          "codigoEmpleado": "156",
+          "nombre": "Ramiro",
+          "apellido": "Cordero",
+          "vacante": "0",
+          "emailCorporativo": "ramiro.cordero@altamar.example",
+          "foto": "fotos/156.svg"
         }
       ]
     },
@@ -863,12 +1390,56 @@
           "nombreDepartamento": "TRANSPORTE",
           "nombreLineaNegocio": "TRANSPORTE",
           "nombreCentroCosto": "TRANSPORTE - TRANSPORTE",
-          "codigoEmpleado": "133",
-          "nombre": "Lorena",
-          "apellido": "Valdivieso",
+          "codigoEmpleado": "157",
+          "nombre": "Tatiana",
+          "apellido": "Villacís",
           "vacante": "0",
-          "emailCorporativo": "lorena.valdivieso@altamar.example",
-          "foto": "fotos/133.svg"
+          "emailCorporativo": "tatiana.villacis@altamar.example",
+          "foto": "fotos/157.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00073",
+      "codigoPosicionReporta": "00027",
+      "puesto": "MONITORISTA GPS",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "TRANSPORTE",
+      "nombreLineaNegocio": "TRANSPORTE",
+      "nombreCentroCosto": "TRANSPORTE - TRANSPORTE",
+      "esVacante": "0",
+      "totalPlazas": "2",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00073",
+          "codigoPosicionReporta": "00027",
+          "puesto": "MONITORISTA GPS",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "TRANSPORTE",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - TRANSPORTE",
+          "codigoEmpleado": "158",
+          "nombre": "Ernesto",
+          "apellido": "Arteaga",
+          "vacante": "0",
+          "emailCorporativo": "ernesto.arteaga@altamar.example",
+          "foto": "fotos/158.svg"
+        },
+        {
+          "codigoPosicion": "00073",
+          "codigoPosicionReporta": "00027",
+          "puesto": "MONITORISTA GPS",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "TRANSPORTE",
+          "nombreLineaNegocio": "TRANSPORTE",
+          "nombreCentroCosto": "TRANSPORTE - TRANSPORTE",
+          "codigoEmpleado": "159",
+          "nombre": "Bianca",
+          "apellido": "Jaramillo",
+          "vacante": "0",
+          "emailCorporativo": "bianca.jaramillo@altamar.example",
+          "foto": "fotos/159.svg"
         }
       ]
     },
@@ -892,12 +1463,12 @@
           "nombreDepartamento": "ALMACENAJE",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - ALMACENAJE",
-          "codigoEmpleado": "134",
-          "nombre": "Bruno",
-          "apellido": "Zambrano",
+          "codigoEmpleado": "160",
+          "nombre": "Germán",
+          "apellido": "Bermeo",
           "vacante": "0",
-          "emailCorporativo": "bruno.zambrano@altamar.example",
-          "foto": "fotos/134.svg"
+          "emailCorporativo": "german.bermeo@altamar.example",
+          "foto": "fotos/160.svg"
         }
       ]
     },
@@ -921,12 +1492,12 @@
           "nombreDepartamento": "CENTRO NORTE",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
-          "codigoEmpleado": "135",
-          "nombre": "Ximena",
-          "apellido": "Tapia",
+          "codigoEmpleado": "161",
+          "nombre": "Alejandra",
+          "apellido": "Carrión",
           "vacante": "0",
-          "emailCorporativo": "ximena.tapia@altamar.example",
-          "foto": "fotos/135.svg"
+          "emailCorporativo": "alejandra.carrion@altamar.example",
+          "foto": "fotos/161.svg"
         }
       ]
     },
@@ -950,12 +1521,12 @@
           "nombreDepartamento": "CENTRO NORTE",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
-          "codigoEmpleado": "136",
-          "nombre": "Fabián",
-          "apellido": "Coronel",
+          "codigoEmpleado": "162",
+          "nombre": "Francisco",
+          "apellido": "Chiriboga",
           "vacante": "0",
-          "emailCorporativo": "fabian.coronel@altamar.example",
-          "foto": "fotos/136.svg"
+          "emailCorporativo": "francisco.chiriboga@altamar.example",
+          "foto": "fotos/162.svg"
         },
         {
           "codigoPosicion": "00032",
@@ -965,12 +1536,12 @@
           "nombreDepartamento": "CENTRO NORTE",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
-          "codigoEmpleado": "137",
-          "nombre": "Mónica",
-          "apellido": "Sarmiento",
+          "codigoEmpleado": "163",
+          "nombre": "Beatriz",
+          "apellido": "Pazmiño",
           "vacante": "0",
-          "emailCorporativo": "monica.sarmiento@altamar.example",
-          "foto": "fotos/137.svg"
+          "emailCorporativo": "beatriz.pazmino@altamar.example",
+          "foto": "fotos/163.svg"
         }
       ]
     },
@@ -983,7 +1554,7 @@
       "nombreLineaNegocio": "ALMACENAJE",
       "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
       "esVacante": "0",
-      "totalPlazas": "2",
+      "totalPlazas": "4",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -994,12 +1565,12 @@
           "nombreDepartamento": "CENTRO NORTE",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
-          "codigoEmpleado": "138",
-          "nombre": "Álvaro",
-          "apellido": "Salvador",
+          "codigoEmpleado": "164",
+          "nombre": "Manuel",
+          "apellido": "Encalada",
           "vacante": "0",
-          "emailCorporativo": "alvaro.salvador@altamar.example",
-          "foto": "fotos/138.svg"
+          "emailCorporativo": "manuel.encalada@altamar.example",
+          "foto": "fotos/164.svg"
         },
         {
           "codigoPosicion": "00033",
@@ -1009,12 +1580,42 @@
           "nombreDepartamento": "CENTRO NORTE",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
-          "codigoEmpleado": "139",
-          "nombre": "Elena",
-          "apellido": "Montalvo",
+          "codigoEmpleado": "165",
+          "nombre": "Claudia",
+          "apellido": "Guerrero",
           "vacante": "0",
-          "emailCorporativo": "elena.montalvo@altamar.example",
-          "foto": "fotos/139.svg"
+          "emailCorporativo": "claudia.guerrero@altamar.example",
+          "foto": "fotos/165.svg"
+        },
+        {
+          "codigoPosicion": "00033",
+          "codigoPosicionReporta": "00032",
+          "puesto": "OPERADOR DE MONTACARGAS",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO NORTE",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
+          "codigoEmpleado": "166",
+          "nombre": "Ricardo",
+          "apellido": "Peralta",
+          "vacante": "0",
+          "emailCorporativo": "ricardo.peralta@altamar.example",
+          "foto": "fotos/166.svg"
+        },
+        {
+          "codigoPosicion": "00033",
+          "codigoPosicionReporta": "00032",
+          "puesto": "OPERADOR DE MONTACARGAS",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO NORTE",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
+          "codigoEmpleado": "167",
+          "nombre": "Lourdes",
+          "apellido": "Ochoa",
+          "vacante": "0",
+          "emailCorporativo": "lourdes.ochoa@altamar.example",
+          "foto": "fotos/167.svg"
         }
       ]
     },
@@ -1027,7 +1628,7 @@
       "nombreLineaNegocio": "ALMACENAJE",
       "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
       "esVacante": "0",
-      "totalPlazas": "2",
+      "totalPlazas": "4",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -1038,12 +1639,12 @@
           "nombreDepartamento": "CENTRO NORTE",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
-          "codigoEmpleado": "140",
-          "nombre": "Cristian",
-          "apellido": "Maldonado",
+          "codigoEmpleado": "168",
+          "nombre": "Vicente",
+          "apellido": "Paredes",
           "vacante": "0",
-          "emailCorporativo": "cristian.maldonado@altamar.example",
-          "foto": "fotos/140.svg"
+          "emailCorporativo": "vicente.paredes@altamar.example",
+          "foto": "fotos/168.svg"
         },
         {
           "codigoPosicion": "00034",
@@ -1053,12 +1654,42 @@
           "nombreDepartamento": "CENTRO NORTE",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
-          "codigoEmpleado": "141",
-          "nombre": "Silvia",
-          "apellido": "Vásconez",
+          "codigoEmpleado": "169",
+          "nombre": "Gloria",
+          "apellido": "Villavicencio",
           "vacante": "0",
-          "emailCorporativo": "silvia.vasconez@altamar.example",
-          "foto": "fotos/141.svg"
+          "emailCorporativo": "gloria.villavicencio@altamar.example",
+          "foto": "fotos/169.svg"
+        },
+        {
+          "codigoPosicion": "00034",
+          "codigoPosicionReporta": "00032",
+          "puesto": "AUXILIAR DE BODEGA",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO NORTE",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
+          "codigoEmpleado": "170",
+          "nombre": "Raúl",
+          "apellido": "Salvador",
+          "vacante": "0",
+          "emailCorporativo": "raul.salvador@altamar.example",
+          "foto": "fotos/170.svg"
+        },
+        {
+          "codigoPosicion": "00034",
+          "codigoPosicionReporta": "00032",
+          "puesto": "AUXILIAR DE BODEGA",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO NORTE",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO NORTE",
+          "codigoEmpleado": "171",
+          "nombre": "Norma",
+          "apellido": "Montalvo",
+          "vacante": "0",
+          "emailCorporativo": "norma.montalvo@altamar.example",
+          "foto": "fotos/171.svg"
         }
       ]
     },
@@ -1082,12 +1713,12 @@
           "nombreDepartamento": "CENTRO SUR",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
-          "codigoEmpleado": "142",
-          "nombre": "Marco",
-          "apellido": "Navas",
+          "codigoEmpleado": "172",
+          "nombre": "Arturo",
+          "apellido": "Maldonado",
           "vacante": "0",
-          "emailCorporativo": "marco.navas@altamar.example",
-          "foto": "fotos/142.svg"
+          "emailCorporativo": "arturo.maldonado@altamar.example",
+          "foto": "fotos/172.svg"
         }
       ]
     },
@@ -1111,12 +1742,12 @@
           "nombreDepartamento": "CENTRO SUR",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
-          "codigoEmpleado": "143",
-          "nombre": "Adriana",
-          "apellido": "Larrea",
+          "codigoEmpleado": "173",
+          "nombre": "Susana",
+          "apellido": "Vásconez",
           "vacante": "0",
-          "emailCorporativo": "adriana.larrea@altamar.example",
-          "foto": "fotos/143.svg"
+          "emailCorporativo": "susana.vasconez@altamar.example",
+          "foto": "fotos/173.svg"
         }
       ]
     },
@@ -1128,10 +1759,129 @@
       "nombreDepartamento": "CENTRO SUR",
       "nombreLineaNegocio": "ALMACENAJE",
       "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
-      "esVacante": "1",
-      "totalPlazas": "1",
+      "esVacante": "0",
+      "totalPlazas": "3",
       "plazasVacantes": "1",
-      "Empleado": []
+      "Empleado": [
+        {
+          "codigoPosicion": "00037",
+          "codigoPosicionReporta": "00036",
+          "puesto": "AUXILIAR DE INVENTARIO",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO SUR",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
+          "codigoEmpleado": "174",
+          "nombre": "Jorge",
+          "apellido": "Navas",
+          "vacante": "0",
+          "emailCorporativo": "jorge.navas@altamar.example",
+          "foto": "fotos/174.svg"
+        },
+        {
+          "codigoPosicion": "00037",
+          "codigoPosicionReporta": "00036",
+          "puesto": "AUXILIAR DE INVENTARIO",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO SUR",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
+          "codigoEmpleado": "175",
+          "nombre": "Miriam",
+          "apellido": "Rivadeneira",
+          "vacante": "0",
+          "emailCorporativo": "miriam.rivadeneira@altamar.example",
+          "foto": "fotos/175.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00080",
+      "codigoPosicionReporta": "00035",
+      "puesto": "SUPERVISOR DE DESPACHO",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "CENTRO SUR",
+      "nombreLineaNegocio": "ALMACENAJE",
+      "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00080",
+          "codigoPosicionReporta": "00035",
+          "puesto": "SUPERVISOR DE DESPACHO",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "CENTRO SUR",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
+          "codigoEmpleado": "176",
+          "nombre": "Fausto",
+          "apellido": "Granda",
+          "vacante": "0",
+          "emailCorporativo": "fausto.granda@altamar.example",
+          "foto": "fotos/176.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00081",
+      "codigoPosicionReporta": "00080",
+      "puesto": "AUXILIAR DE DESPACHO DE BODEGA",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "CENTRO SUR",
+      "nombreLineaNegocio": "ALMACENAJE",
+      "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
+      "esVacante": "0",
+      "totalPlazas": "3",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00081",
+          "codigoPosicionReporta": "00080",
+          "puesto": "AUXILIAR DE DESPACHO DE BODEGA",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO SUR",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
+          "codigoEmpleado": "177",
+          "nombre": "Paola",
+          "apellido": "Benítez",
+          "vacante": "0",
+          "emailCorporativo": "paola.benitez@altamar.example",
+          "foto": "fotos/177.svg"
+        },
+        {
+          "codigoPosicion": "00081",
+          "codigoPosicionReporta": "00080",
+          "puesto": "AUXILIAR DE DESPACHO DE BODEGA",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO SUR",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
+          "codigoEmpleado": "178",
+          "nombre": "Rubén",
+          "apellido": "Robalino",
+          "vacante": "0",
+          "emailCorporativo": "ruben.robalino@altamar.example",
+          "foto": "fotos/178.svg"
+        },
+        {
+          "codigoPosicion": "00081",
+          "codigoPosicionReporta": "00080",
+          "puesto": "AUXILIAR DE DESPACHO DE BODEGA",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO SUR",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO SUR",
+          "codigoEmpleado": "179",
+          "nombre": "Gisela",
+          "apellido": "Proaño",
+          "vacante": "0",
+          "emailCorporativo": "gisela.proano@altamar.example",
+          "foto": "fotos/179.svg"
+        }
+      ]
     },
     {
       "codigoPosicion": "00038",
@@ -1153,12 +1903,129 @@
           "nombreDepartamento": "CALIDAD",
           "nombreLineaNegocio": "ALMACENAJE",
           "nombreCentroCosto": "ALMACENAJE - CALIDAD",
-          "codigoEmpleado": "144",
-          "nombre": "Pablo",
-          "apellido": "Espinel",
+          "codigoEmpleado": "180",
+          "nombre": "Wilson",
+          "apellido": "Lozada",
           "vacante": "0",
-          "emailCorporativo": "pablo.espinel@altamar.example",
-          "foto": "fotos/144.svg"
+          "emailCorporativo": "wilson.lozada@altamar.example",
+          "foto": "fotos/180.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00082",
+      "codigoPosicionReporta": "00038",
+      "puesto": "INSPECTOR DE CALIDAD",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "CALIDAD",
+      "nombreLineaNegocio": "ALMACENAJE",
+      "nombreCentroCosto": "ALMACENAJE - CALIDAD",
+      "esVacante": "0",
+      "totalPlazas": "2",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00082",
+          "codigoPosicionReporta": "00038",
+          "puesto": "INSPECTOR DE CALIDAD",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "CALIDAD",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CALIDAD",
+          "codigoEmpleado": "181",
+          "nombre": "Estefanía",
+          "apellido": "Calderón",
+          "vacante": "0",
+          "emailCorporativo": "estefania.calderon@altamar.example",
+          "foto": "fotos/181.svg"
+        },
+        {
+          "codigoPosicion": "00082",
+          "codigoPosicionReporta": "00038",
+          "puesto": "INSPECTOR DE CALIDAD",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "CALIDAD",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CALIDAD",
+          "codigoEmpleado": "182",
+          "nombre": "Marcelo",
+          "apellido": "Montesdeoca",
+          "vacante": "0",
+          "emailCorporativo": "marcelo.montesdeoca@altamar.example",
+          "foto": "fotos/182.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00083",
+      "codigoPosicionReporta": "00030",
+      "puesto": "JEFE DE CENTRO DE DISTRIBUCIÓN ORIENTE",
+      "nivelJerarquico": "4",
+      "nombreDepartamento": "CENTRO ORIENTE",
+      "nombreLineaNegocio": "ALMACENAJE",
+      "nombreCentroCosto": "ALMACENAJE - CENTRO ORIENTE",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00083",
+          "codigoPosicionReporta": "00030",
+          "puesto": "JEFE DE CENTRO DE DISTRIBUCIÓN ORIENTE",
+          "nivelJerarquico": "4",
+          "nombreDepartamento": "CENTRO ORIENTE",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO ORIENTE",
+          "codigoEmpleado": "183",
+          "nombre": "Johanna",
+          "apellido": "Torres",
+          "vacante": "0",
+          "emailCorporativo": "johanna.torres@altamar.example",
+          "foto": "fotos/183.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00084",
+      "codigoPosicionReporta": "00083",
+      "puesto": "AUXILIAR DE BODEGA ORIENTE",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "CENTRO ORIENTE",
+      "nombreLineaNegocio": "ALMACENAJE",
+      "nombreCentroCosto": "ALMACENAJE - CENTRO ORIENTE",
+      "esVacante": "0",
+      "totalPlazas": "2",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00084",
+          "codigoPosicionReporta": "00083",
+          "puesto": "AUXILIAR DE BODEGA ORIENTE",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO ORIENTE",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO ORIENTE",
+          "codigoEmpleado": "184",
+          "nombre": "Patricio",
+          "apellido": "Ordóñez",
+          "vacante": "0",
+          "emailCorporativo": "patricio.ordonez@altamar.example",
+          "foto": "fotos/184.svg"
+        },
+        {
+          "codigoPosicion": "00084",
+          "codigoPosicionReporta": "00083",
+          "puesto": "AUXILIAR DE BODEGA ORIENTE",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "CENTRO ORIENTE",
+          "nombreLineaNegocio": "ALMACENAJE",
+          "nombreCentroCosto": "ALMACENAJE - CENTRO ORIENTE",
+          "codigoEmpleado": "185",
+          "nombre": "Viviana",
+          "apellido": "Cevallos",
+          "vacante": "0",
+          "emailCorporativo": "viviana.cevallos@altamar.example",
+          "foto": "fotos/185.svg"
         }
       ]
     },
@@ -1182,12 +2049,12 @@
           "nombreDepartamento": "COMERCIO EXTERIOR",
           "nombreLineaNegocio": "ADUANAS",
           "nombreCentroCosto": "ADUANAS - COMERCIO EXTERIOR",
-          "codigoEmpleado": "145",
-          "nombre": "Julia",
-          "apellido": "Viteri",
+          "codigoEmpleado": "186",
+          "nombre": "Edison",
+          "apellido": "Andrade",
           "vacante": "0",
-          "emailCorporativo": "julia.viteri@altamar.example",
-          "foto": "fotos/145.svg"
+          "emailCorporativo": "edison.andrade@altamar.example",
+          "foto": "fotos/186.svg"
         }
       ]
     },
@@ -1211,12 +2078,12 @@
           "nombreDepartamento": "TRÁMITES",
           "nombreLineaNegocio": "ADUANAS",
           "nombreCentroCosto": "ADUANAS - TRÁMITES",
-          "codigoEmpleado": "146",
-          "nombre": "Héctor",
-          "apellido": "Aguirre",
+          "codigoEmpleado": "187",
+          "nombre": "Maribel",
+          "apellido": "Merino",
           "vacante": "0",
-          "emailCorporativo": "hector.aguirre@altamar.example",
-          "foto": "fotos/146.svg"
+          "emailCorporativo": "maribel.merino@altamar.example",
+          "foto": "fotos/187.svg"
         }
       ]
     },
@@ -1229,7 +2096,7 @@
       "nombreLineaNegocio": "ADUANAS",
       "nombreCentroCosto": "ADUANAS - TRÁMITES",
       "esVacante": "0",
-      "totalPlazas": "2",
+      "totalPlazas": "4",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -1240,12 +2107,12 @@
           "nombreDepartamento": "TRÁMITES",
           "nombreLineaNegocio": "ADUANAS",
           "nombreCentroCosto": "ADUANAS - TRÁMITES",
-          "codigoEmpleado": "147",
-          "nombre": "Karla",
-          "apellido": "Pazmiño",
+          "codigoEmpleado": "188",
+          "nombre": "Fernando",
+          "apellido": "Moncayo",
           "vacante": "0",
-          "emailCorporativo": "karla.pazmino@altamar.example",
-          "foto": "fotos/147.svg"
+          "emailCorporativo": "fernando.moncayo@altamar.example",
+          "foto": "fotos/188.svg"
         },
         {
           "codigoPosicion": "00042",
@@ -1255,12 +2122,159 @@
           "nombreDepartamento": "TRÁMITES",
           "nombreLineaNegocio": "ADUANAS",
           "nombreCentroCosto": "ADUANAS - TRÁMITES",
-          "codigoEmpleado": "148",
-          "nombre": "Simón",
-          "apellido": "Encalada",
+          "codigoEmpleado": "189",
+          "nombre": "Lidia",
+          "apellido": "Cueva",
           "vacante": "0",
-          "emailCorporativo": "simon.encalada@altamar.example",
-          "foto": "fotos/148.svg"
+          "emailCorporativo": "lidia.cueva@altamar.example",
+          "foto": "fotos/189.svg"
+        },
+        {
+          "codigoPosicion": "00042",
+          "codigoPosicionReporta": "00041",
+          "puesto": "AGENTE DE ADUANA",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "TRÁMITES",
+          "nombreLineaNegocio": "ADUANAS",
+          "nombreCentroCosto": "ADUANAS - TRÁMITES",
+          "codigoEmpleado": "190",
+          "nombre": "Xavier",
+          "apellido": "Romo",
+          "vacante": "0",
+          "emailCorporativo": "xavier.romo@altamar.example",
+          "foto": "fotos/190.svg"
+        },
+        {
+          "codigoPosicion": "00042",
+          "codigoPosicionReporta": "00041",
+          "puesto": "AGENTE DE ADUANA",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "TRÁMITES",
+          "nombreLineaNegocio": "ADUANAS",
+          "nombreCentroCosto": "ADUANAS - TRÁMITES",
+          "codigoEmpleado": "191",
+          "nombre": "Nathaly",
+          "apellido": "Larrea",
+          "vacante": "0",
+          "emailCorporativo": "nathaly.larrea@altamar.example",
+          "foto": "fotos/191.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00090",
+      "codigoPosicionReporta": "00041",
+      "puesto": "ASISTENTE DE TRÁMITES",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "TRÁMITES",
+      "nombreLineaNegocio": "ADUANAS",
+      "nombreCentroCosto": "ADUANAS - TRÁMITES",
+      "esVacante": "0",
+      "totalPlazas": "2",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00090",
+          "codigoPosicionReporta": "00041",
+          "puesto": "ASISTENTE DE TRÁMITES",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "TRÁMITES",
+          "nombreLineaNegocio": "ADUANAS",
+          "nombreCentroCosto": "ADUANAS - TRÁMITES",
+          "codigoEmpleado": "192",
+          "nombre": "Mauricio",
+          "apellido": "Espinel",
+          "vacante": "0",
+          "emailCorporativo": "mauricio.espinel@altamar.example",
+          "foto": "fotos/192.svg"
+        },
+        {
+          "codigoPosicion": "00090",
+          "codigoPosicionReporta": "00041",
+          "puesto": "ASISTENTE DE TRÁMITES",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "TRÁMITES",
+          "nombreLineaNegocio": "ADUANAS",
+          "nombreCentroCosto": "ADUANAS - TRÁMITES",
+          "codigoEmpleado": "193",
+          "nombre": "Cristina",
+          "apellido": "Viteri",
+          "vacante": "0",
+          "emailCorporativo": "cristina.viteri@altamar.example",
+          "foto": "fotos/193.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00091",
+      "codigoPosicionReporta": "00040",
+      "puesto": "JEFE DE CARGA INTERNACIONAL",
+      "nivelJerarquico": "4",
+      "nombreDepartamento": "CARGA INTERNACIONAL",
+      "nombreLineaNegocio": "ADUANAS",
+      "nombreCentroCosto": "ADUANAS - CARGA INTERNACIONAL",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00091",
+          "codigoPosicionReporta": "00040",
+          "puesto": "JEFE DE CARGA INTERNACIONAL",
+          "nivelJerarquico": "4",
+          "nombreDepartamento": "CARGA INTERNACIONAL",
+          "nombreLineaNegocio": "ADUANAS",
+          "nombreCentroCosto": "ADUANAS - CARGA INTERNACIONAL",
+          "codigoEmpleado": "194",
+          "nombre": "Byron",
+          "apellido": "Aguirre",
+          "vacante": "0",
+          "emailCorporativo": "byron.aguirre@altamar.example",
+          "foto": "fotos/194.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00092",
+      "codigoPosicionReporta": "00091",
+      "puesto": "COORDINADOR DE EMBARQUES",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "CARGA INTERNACIONAL",
+      "nombreLineaNegocio": "ADUANAS",
+      "nombreCentroCosto": "ADUANAS - CARGA INTERNACIONAL",
+      "esVacante": "0",
+      "totalPlazas": "2",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00092",
+          "codigoPosicionReporta": "00091",
+          "puesto": "COORDINADOR DE EMBARQUES",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "CARGA INTERNACIONAL",
+          "nombreLineaNegocio": "ADUANAS",
+          "nombreCentroCosto": "ADUANAS - CARGA INTERNACIONAL",
+          "codigoEmpleado": "195",
+          "nombre": "Jessica",
+          "apellido": "Salazar",
+          "vacante": "0",
+          "emailCorporativo": "jessica.salazar@altamar.example",
+          "foto": "fotos/195.svg"
+        },
+        {
+          "codigoPosicion": "00092",
+          "codigoPosicionReporta": "00091",
+          "puesto": "COORDINADOR DE EMBARQUES",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "CARGA INTERNACIONAL",
+          "nombreLineaNegocio": "ADUANAS",
+          "nombreCentroCosto": "ADUANAS - CARGA INTERNACIONAL",
+          "codigoEmpleado": "196",
+          "nombre": "Henry",
+          "apellido": "Bustamante",
+          "vacante": "0",
+          "emailCorporativo": "henry.bustamante@altamar.example",
+          "foto": "fotos/196.svg"
         }
       ]
     },
@@ -1273,7 +2287,7 @@
       "nombreLineaNegocio": "ADUANAS",
       "nombreCentroCosto": "ADUANAS - COMERCIO EXTERIOR",
       "esVacante": "0",
-      "totalPlazas": "1",
+      "totalPlazas": "2",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -1284,12 +2298,27 @@
           "nombreDepartamento": "COMERCIO EXTERIOR",
           "nombreLineaNegocio": "ADUANAS",
           "nombreCentroCosto": "ADUANAS - COMERCIO EXTERIOR",
-          "codigoEmpleado": "149",
-          "nombre": "Rocío",
-          "apellido": "Guerrero",
+          "codigoEmpleado": "197",
+          "nombre": "Melissa",
+          "apellido": "Valdivieso",
           "vacante": "0",
-          "emailCorporativo": "rocio.guerrero@altamar.example",
-          "foto": "fotos/149.svg"
+          "emailCorporativo": "melissa.valdivieso@altamar.example",
+          "foto": "fotos/197.svg"
+        },
+        {
+          "codigoPosicion": "00043",
+          "codigoPosicionReporta": "00040",
+          "puesto": "ANALISTA DE CUMPLIMIENTO",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "COMERCIO EXTERIOR",
+          "nombreLineaNegocio": "ADUANAS",
+          "nombreCentroCosto": "ADUANAS - COMERCIO EXTERIOR",
+          "codigoEmpleado": "198",
+          "nombre": "Kevin",
+          "apellido": "Zambrano",
+          "vacante": "0",
+          "emailCorporativo": "kevin.zambrano@altamar.example",
+          "foto": "fotos/198.svg"
         }
       ]
     },
@@ -1313,12 +2342,12 @@
           "nombreDepartamento": "COMERCIAL",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - COMERCIAL",
-          "codigoEmpleado": "150",
-          "nombre": "Leonardo",
-          "apellido": "Peralta",
+          "codigoEmpleado": "199",
+          "nombre": "Rosa",
+          "apellido": "Tapia",
           "vacante": "0",
-          "emailCorporativo": "leonardo.peralta@altamar.example",
-          "foto": "fotos/150.svg"
+          "emailCorporativo": "rosa.tapia@altamar.example",
+          "foto": "fotos/199.svg"
         }
       ]
     },
@@ -1342,12 +2371,12 @@
           "nombreDepartamento": "VENTAS",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - VENTAS",
-          "codigoEmpleado": "151",
-          "nombre": "Inés",
-          "apellido": "Ochoa",
+          "codigoEmpleado": "200",
+          "nombre": "Darío",
+          "apellido": "Coronel",
           "vacante": "0",
-          "emailCorporativo": "ines.ochoa@altamar.example",
-          "foto": "fotos/151.svg"
+          "emailCorporativo": "dario.coronel@altamar.example",
+          "foto": "fotos/200.svg"
         }
       ]
     },
@@ -1360,7 +2389,7 @@
       "nombreLineaNegocio": "COMERCIAL",
       "nombreCentroCosto": "COMERCIAL - VENTAS",
       "esVacante": "0",
-      "totalPlazas": "3",
+      "totalPlazas": "5",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -1371,12 +2400,12 @@
           "nombreDepartamento": "VENTAS",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - VENTAS",
-          "codigoEmpleado": "152",
-          "nombre": "Óscar",
-          "apellido": "Ordóñez",
+          "codigoEmpleado": "201",
+          "nombre": "Elizabeth",
+          "apellido": "Sarmiento",
           "vacante": "0",
-          "emailCorporativo": "oscar.ordonez@altamar.example",
-          "foto": "fotos/152.svg"
+          "emailCorporativo": "elizabeth.sarmiento@altamar.example",
+          "foto": "fotos/201.svg"
         },
         {
           "codigoPosicion": "00052",
@@ -1386,12 +2415,12 @@
           "nombreDepartamento": "VENTAS",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - VENTAS",
-          "codigoEmpleado": "153",
-          "nombre": "Pilar",
-          "apellido": "Cevallos",
+          "codigoEmpleado": "202",
+          "nombre": "Geovanny",
+          "apellido": "Mejía",
           "vacante": "0",
-          "emailCorporativo": "pilar.cevallos@altamar.example",
-          "foto": "fotos/153.svg"
+          "emailCorporativo": "geovanny.mejia@altamar.example",
+          "foto": "fotos/202.svg"
         },
         {
           "codigoPosicion": "00052",
@@ -1401,12 +2430,130 @@
           "nombreDepartamento": "VENTAS",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - VENTAS",
-          "codigoEmpleado": "154",
-          "nombre": "Gonzalo",
-          "apellido": "Andrade",
+          "codigoEmpleado": "203",
+          "nombre": "Liliana",
+          "apellido": "Iturralde",
           "vacante": "0",
-          "emailCorporativo": "gonzalo.andrade@altamar.example",
-          "foto": "fotos/154.svg"
+          "emailCorporativo": "liliana.iturralde@altamar.example",
+          "foto": "fotos/203.svg"
+        },
+        {
+          "codigoPosicion": "00052",
+          "codigoPosicionReporta": "00051",
+          "puesto": "EJECUTIVO DE CUENTA",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "VENTAS",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - VENTAS",
+          "codigoEmpleado": "204",
+          "nombre": "Ángel",
+          "apellido": "Cordero",
+          "vacante": "0",
+          "emailCorporativo": "angel.cordero@altamar.example",
+          "foto": "fotos/204.svg"
+        },
+        {
+          "codigoPosicion": "00052",
+          "codigoPosicionReporta": "00051",
+          "puesto": "EJECUTIVO DE CUENTA",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "VENTAS",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - VENTAS",
+          "codigoEmpleado": "205",
+          "nombre": "Marisol",
+          "apellido": "Villacís",
+          "vacante": "0",
+          "emailCorporativo": "marisol.villacis@altamar.example",
+          "foto": "fotos/205.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00093",
+      "codigoPosicionReporta": "00050",
+      "puesto": "JEFE DE VENTAS PYMES",
+      "nivelJerarquico": "4",
+      "nombreDepartamento": "VENTAS",
+      "nombreLineaNegocio": "COMERCIAL",
+      "nombreCentroCosto": "COMERCIAL - VENTAS",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00093",
+          "codigoPosicionReporta": "00050",
+          "puesto": "JEFE DE VENTAS PYMES",
+          "nivelJerarquico": "4",
+          "nombreDepartamento": "VENTAS",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - VENTAS",
+          "codigoEmpleado": "206",
+          "nombre": "Javier",
+          "apellido": "Arteaga",
+          "vacante": "0",
+          "emailCorporativo": "javier.arteaga@altamar.example",
+          "foto": "fotos/206.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00094",
+      "codigoPosicionReporta": "00093",
+      "puesto": "EJECUTIVO DE VENTAS PYMES",
+      "nivelJerarquico": "5",
+      "nombreDepartamento": "VENTAS",
+      "nombreLineaNegocio": "COMERCIAL",
+      "nombreCentroCosto": "COMERCIAL - VENTAS",
+      "esVacante": "0",
+      "totalPlazas": "3",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00094",
+          "codigoPosicionReporta": "00093",
+          "puesto": "EJECUTIVO DE VENTAS PYMES",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "VENTAS",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - VENTAS",
+          "codigoEmpleado": "207",
+          "nombre": "Yolanda",
+          "apellido": "Jaramillo",
+          "vacante": "0",
+          "emailCorporativo": "yolanda.jaramillo@altamar.example",
+          "foto": "fotos/207.svg"
+        },
+        {
+          "codigoPosicion": "00094",
+          "codigoPosicionReporta": "00093",
+          "puesto": "EJECUTIVO DE VENTAS PYMES",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "VENTAS",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - VENTAS",
+          "codigoEmpleado": "208",
+          "nombre": "Saúl",
+          "apellido": "Bermeo",
+          "vacante": "0",
+          "emailCorporativo": "saul.bermeo@altamar.example",
+          "foto": "fotos/208.svg"
+        },
+        {
+          "codigoPosicion": "00094",
+          "codigoPosicionReporta": "00093",
+          "puesto": "EJECUTIVO DE VENTAS PYMES",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "VENTAS",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - VENTAS",
+          "codigoEmpleado": "209",
+          "nombre": "Mercedes",
+          "apellido": "Carrión",
+          "vacante": "0",
+          "emailCorporativo": "mercedes.carrion@altamar.example",
+          "foto": "fotos/209.svg"
         }
       ]
     },
@@ -1430,12 +2577,12 @@
           "nombreDepartamento": "COMUNICACIÓN",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - COMUNICACIÓN",
-          "codigoEmpleado": "155",
-          "nombre": "Diana",
-          "apellido": "Merino",
+          "codigoEmpleado": "210",
+          "nombre": "Iker",
+          "apellido": "Chiriboga",
           "vacante": "0",
-          "emailCorporativo": "diana.merino@altamar.example",
-          "foto": "fotos/155.svg"
+          "emailCorporativo": "iker.chiriboga@altamar.example",
+          "foto": "fotos/210.svg"
         }
       ]
     },
@@ -1448,7 +2595,7 @@
       "nombreLineaNegocio": "COMERCIAL",
       "nombreCentroCosto": "COMERCIAL - COMUNICACIÓN",
       "esVacante": "0",
-      "totalPlazas": "1",
+      "totalPlazas": "2",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -1459,12 +2606,56 @@
           "nombreDepartamento": "COMUNICACIÓN",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - COMUNICACIÓN",
-          "codigoEmpleado": "156",
-          "nombre": "Ramiro",
-          "apellido": "Cordero",
+          "codigoEmpleado": "211",
+          "nombre": "Noemí",
+          "apellido": "Pazmiño",
           "vacante": "0",
-          "emailCorporativo": "ramiro.cordero@altamar.example",
-          "foto": "fotos/156.svg"
+          "emailCorporativo": "noemi.pazmino@altamar.example",
+          "foto": "fotos/211.svg"
+        },
+        {
+          "codigoPosicion": "00054",
+          "codigoPosicionReporta": "00053",
+          "puesto": "DISEÑADOR GRÁFICO",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "COMUNICACIÓN",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - COMUNICACIÓN",
+          "codigoEmpleado": "212",
+          "nombre": "Franklin",
+          "apellido": "Encalada",
+          "vacante": "0",
+          "emailCorporativo": "franklin.encalada@altamar.example",
+          "foto": "fotos/212.svg"
+        }
+      ]
+    },
+    {
+      "codigoPosicion": "00095",
+      "codigoPosicionReporta": "00053",
+      "puesto": "COMMUNITY MANAGER",
+      "nivelJerarquico": "6",
+      "nombreDepartamento": "COMUNICACIÓN",
+      "nombreLineaNegocio": "COMERCIAL",
+      "nombreCentroCosto": "COMERCIAL - COMUNICACIÓN",
+      "esVacante": "0",
+      "totalPlazas": "1",
+      "plazasVacantes": "0",
+      "Empleado": [
+        {
+          "codigoPosicion": "00095",
+          "codigoPosicionReporta": "00053",
+          "puesto": "COMMUNITY MANAGER",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "COMUNICACIÓN",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - COMUNICACIÓN",
+          "codigoEmpleado": "213",
+          "nombre": "Carla",
+          "apellido": "Guerrero",
+          "vacante": "0",
+          "emailCorporativo": "carla.guerrero@altamar.example",
+          "foto": "fotos/213.svg"
         }
       ]
     },
@@ -1488,12 +2679,12 @@
           "nombreDepartamento": "SERVICIO AL CLIENTE",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - SERVICIO AL CLIENTE",
-          "codigoEmpleado": "157",
-          "nombre": "Tatiana",
-          "apellido": "Villacís",
+          "codigoEmpleado": "214",
+          "nombre": "Bolívar",
+          "apellido": "Peralta",
           "vacante": "0",
-          "emailCorporativo": "tatiana.villacis@altamar.example",
-          "foto": "fotos/157.svg"
+          "emailCorporativo": "bolivar.peralta@altamar.example",
+          "foto": "fotos/214.svg"
         }
       ]
     },
@@ -1506,7 +2697,7 @@
       "nombreLineaNegocio": "COMERCIAL",
       "nombreCentroCosto": "COMERCIAL - SERVICIO AL CLIENTE",
       "esVacante": "0",
-      "totalPlazas": "2",
+      "totalPlazas": "4",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -1517,12 +2708,12 @@
           "nombreDepartamento": "SERVICIO AL CLIENTE",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - SERVICIO AL CLIENTE",
-          "codigoEmpleado": "158",
-          "nombre": "Ernesto",
-          "apellido": "Arteaga",
+          "codigoEmpleado": "215",
+          "nombre": "Sandra",
+          "apellido": "Ochoa",
           "vacante": "0",
-          "emailCorporativo": "ernesto.arteaga@altamar.example",
-          "foto": "fotos/158.svg"
+          "emailCorporativo": "sandra.ochoa@altamar.example",
+          "foto": "fotos/215.svg"
         },
         {
           "codigoPosicion": "00056",
@@ -1532,12 +2723,42 @@
           "nombreDepartamento": "SERVICIO AL CLIENTE",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - SERVICIO AL CLIENTE",
-          "codigoEmpleado": "159",
-          "nombre": "Bianca",
-          "apellido": "Jaramillo",
+          "codigoEmpleado": "216",
+          "nombre": "Efraín",
+          "apellido": "Paredes",
           "vacante": "0",
-          "emailCorporativo": "bianca.jaramillo@altamar.example",
-          "foto": "fotos/159.svg"
+          "emailCorporativo": "efrain.paredes@altamar.example",
+          "foto": "fotos/216.svg"
+        },
+        {
+          "codigoPosicion": "00056",
+          "codigoPosicionReporta": "00055",
+          "puesto": "AGENTE DE SERVICIO AL CLIENTE",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "SERVICIO AL CLIENTE",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - SERVICIO AL CLIENTE",
+          "codigoEmpleado": "217",
+          "nombre": "Regina",
+          "apellido": "Villavicencio",
+          "vacante": "0",
+          "emailCorporativo": "regina.villavicencio@altamar.example",
+          "foto": "fotos/217.svg"
+        },
+        {
+          "codigoPosicion": "00056",
+          "codigoPosicionReporta": "00055",
+          "puesto": "AGENTE DE SERVICIO AL CLIENTE",
+          "nivelJerarquico": "6",
+          "nombreDepartamento": "SERVICIO AL CLIENTE",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - SERVICIO AL CLIENTE",
+          "codigoEmpleado": "218",
+          "nombre": "Leandro",
+          "apellido": "Salvador",
+          "vacante": "0",
+          "emailCorporativo": "leandro.salvador@altamar.example",
+          "foto": "fotos/218.svg"
         }
       ]
     },
@@ -1550,7 +2771,7 @@
       "nombreLineaNegocio": "COMERCIAL",
       "nombreCentroCosto": "COMERCIAL - COMERCIAL",
       "esVacante": "0",
-      "totalPlazas": "1",
+      "totalPlazas": "2",
       "plazasVacantes": "0",
       "Empleado": [
         {
@@ -1561,12 +2782,27 @@
           "nombreDepartamento": "COMERCIAL",
           "nombreLineaNegocio": "COMERCIAL",
           "nombreCentroCosto": "COMERCIAL - COMERCIAL",
-          "codigoEmpleado": "160",
-          "nombre": "Germán",
-          "apellido": "Bermeo",
+          "codigoEmpleado": "219",
+          "nombre": "Olga",
+          "apellido": "Montalvo",
           "vacante": "0",
-          "emailCorporativo": "german.bermeo@altamar.example",
-          "foto": "fotos/160.svg"
+          "emailCorporativo": "olga.montalvo@altamar.example",
+          "foto": "fotos/219.svg"
+        },
+        {
+          "codigoPosicion": "00057",
+          "codigoPosicionReporta": "00050",
+          "puesto": "ANALISTA DE PRECIOS",
+          "nivelJerarquico": "5",
+          "nombreDepartamento": "COMERCIAL",
+          "nombreLineaNegocio": "COMERCIAL",
+          "nombreCentroCosto": "COMERCIAL - COMERCIAL",
+          "codigoEmpleado": "220",
+          "nombre": "Damián",
+          "apellido": "Maldonado",
+          "vacante": "0",
+          "emailCorporativo": "damian.maldonado@altamar.example",
+          "foto": "fotos/220.svg"
         }
       ]
     }
