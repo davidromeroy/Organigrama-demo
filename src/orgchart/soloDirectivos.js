@@ -7,7 +7,7 @@
 // contienen la palabra pero no son de dirección van en EXCLUSIONES.
 import { asignarTagsDePlantilla } from "./buildTree";
 
-export const CARGOS_DIRECTIVOS = ["GERENTE", "PRESIDENTE", "AUDITOR", "ASESOR LEGAL"];
+export const CARGOS_DIRECTIVOS = ["GERENTE", "PRESIDENTE", "AUDITOR INTERNO", "ASESOR LEGAL"];
 
 // Títulos que contienen una palabra clave pero NO son cargos de dirección.
 export const EXCLUSIONES = [/\bSUB\s?GERENTE\b/, /ASISTENTE\s+.*GERENTE/, /EN ENTRENAMIENTO/];
