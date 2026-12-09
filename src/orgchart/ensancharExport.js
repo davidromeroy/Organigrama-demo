@@ -22,7 +22,7 @@
 import { PERSON_ICON_PATH } from "./templates";
 
 const K = 1.2;
-const ACENTO = "#2563EB";
+const ACENTO = "#2F6F8F";
 // Nombre en 13 px (pantalla: 14): con 200 px de área de texto un nombre y
 // dos apellidos entran en 2 líneas sin "…".
 const FUENTE_NOMBRE = "13px";

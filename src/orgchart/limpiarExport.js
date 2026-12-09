@@ -30,11 +30,11 @@ const SELECTORES = [".focus-btn", "[data-export-omitir]"];
 //
 // Si se cambia un color acá, hay que cambiarlo también en App.css.
 const COLOR_POR_GRUPO = {
-  GRP_CORPORATIVO: "#3B82F6",
-  GRP_TRANSPORTE: "#06B6D4",
-  GRP_ALMACENAJE: "#8B5CF6",
-  GRP_ADUANAS: "#10B981",
-  GRP_COMERCIAL: "#F43F5E",
+  GRP_CORPORATIVO: "#4D8BB0",
+  GRP_TRANSPORTE: "#3AA7A0",
+  GRP_ALMACENAJE: "#7B6CB5",
+  GRP_ADUANAS: "#7DA453",
+  GRP_COMERCIAL: "#C8648A",
 };
 
 // Aire alrededor del organigrama en el archivo exportado. Sin esto las cajas

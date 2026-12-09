@@ -29,7 +29,7 @@ export function buildMiembrosHtml(miembros, w, h) {
         `justify-content:center;gap:3px;padding:0 4px;${borde}">` +
         `<img src="${escXml(m.foto || "")}" style="width:36px;height:36px;border-radius:50%;` +
         `object-fit:cover;border:1.5px solid #2980b9;" />` +
-        `<div style="font-size:9px;font-weight:700;color:#2563EB;text-align:center;line-height:1.15;` +
+        `<div style="font-size:9px;font-weight:700;color:#2F6F8F;text-align:center;line-height:1.15;` +
         `max-width:${Math.max(slotW - 10, 30)}px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">` +
         `${escXml(nombreCorto)}</div>` +
         `<div style="font-size:8px;color:#797D7F;text-align:center;line-height:1.1;` +
@@ -54,20 +54,20 @@ export function registerTemplates() {
 
   OrgChart.templates.fichaTemplate = Object.assign({}, OrgChart.templates.base);
   OrgChart.templates.fichaTemplate.size = [250, 110];
-  OrgChart.templates.fichaTemplate.editFormHeaderColor = "#2563EB";
+  OrgChart.templates.fichaTemplate.editFormHeaderColor = "#2F6F8F";
   OrgChart.templates.fichaTemplate.defs += `
     <linearGradient id="fichaGradient" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#F3F7FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F2F7F9;stop-opacity:1" />
     </linearGradient>`;
   OrgChart.templates.fichaTemplate.node =
-    '<rect x="0" y="0" width="250" height="110" fill="url(#fichaGradient)" stroke="#BFDBFE" rx="6" ry="6"></rect>';
+    '<rect x="0" y="0" width="250" height="110" fill="url(#fichaGradient)" stroke="#C5DCE6" rx="6" ry="6"></rect>';
   OrgChart.templates.fichaTemplate.img_0 =
     '<clipPath id="{randId}"><circle cx="40" cy="55" r="30"></circle></clipPath>' +
     '<image preserveAspectRatio="xMidYMid slice" clip-path="url(#{randId})" xlink:href="{val}" x="10" y="25" width="60" height="60"></image>';
   OrgChart.templates.fichaTemplate.field_0 =
     '<foreignObject x="85" y="25" width="130" height="40">' +
-    '<div xmlns="http://www.w3.org/1999/xhtml" style="font-size: 14px; font-weight: bold; color: #2563EB; line-height: 1.2; height: auto; max-height: 34px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; text-align: left;">' +
+    '<div xmlns="http://www.w3.org/1999/xhtml" style="font-size: 14px; font-weight: bold; color: #2F6F8F; line-height: 1.2; height: auto; max-height: 34px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; text-align: left;">' +
     "{val}</div></foreignObject>";
   OrgChart.templates.fichaTemplate.field_1 =
     '<foreignObject x="85" y="60" width="130" height="30">' +
@@ -76,7 +76,7 @@ export function registerTemplates() {
   OrgChart.templates.fichaTemplate.field_2 = "";
   OrgChart.templates.fichaTemplate.field_3 =
     '<g class="focus-btn" data-focus-btn="{val}" style="cursor:pointer;" transform="translate(220, 5)">' +
-    '<rect x="0" y="0" width="24" height="24" rx="4" fill="#2563EB" opacity="0.9"></rect>' +
+    '<rect x="0" y="0" width="24" height="24" rx="4" fill="#2F6F8F" opacity="0.9"></rect>' +
     '<circle cx="12" cy="12" r="8" stroke="white" stroke-width="1.5" fill="none"></circle>' +
     '<circle cx="12" cy="12" r="3" fill="white"></circle>' +
     '<line x1="12" y1="4" x2="12" y2="8" stroke="white" stroke-width="1.5"></line>' +
@@ -85,7 +85,7 @@ export function registerTemplates() {
     '<line x1="16" y1="12" x2="20" y2="12" stroke="white" stroke-width="1.5"></line></g>';
 
   const botonDoble =
-    '<rect x="-11" y="2" height="32" width="50" rx="7" ry="7" stroke-width="0" fill="#2563EB"></rect>' +
+    '<rect x="-11" y="2" height="32" width="50" rx="7" ry="7" stroke-width="0" fill="#2F6F8F"></rect>' +
     '<line x1="-5" y1="18" x2="33" y2="18" stroke-width="0.5" stroke="rgba(255,255,255,0.4)"></line>' +
     '<circle stroke="#ffffff" stroke-width="1.2" fill="none" cx="6" cy="9" r="1.5"></circle>' +
     '<rect x="3" y="11" rx="0.5" ry="0.5" height="1.5" width="6" stroke-width="0" fill="#ffffff"></rect>' +
@@ -98,14 +98,14 @@ export function registerTemplates() {
 
   const botonGrupo = `
     <g transform="matrix(1,0,0,1,-11,2)">
-      <rect x="0" y="0" height="32" width="50" rx="7" ry="7" fill="#2563EB"></rect>
+      <rect x="0" y="0" height="32" width="50" rx="7" ry="7" fill="#2F6F8F"></rect>
       <path fill="#ffffff" transform="translate(14, 9) scale(0.9)" d="${PERSON_ICON_PATH}"/>
       <text text-anchor="middle" style="font-size: 11px; cursor:pointer;" font-weight="bold" fill="#ffffff" x="39" y="20">{children-count}</text>
     </g>`;
 
   const botonPersona = `
     <g transform="matrix(1,0,0,1,-11,2)">
-      <rect x="0" y="0" height="32" width="50" rx="7" ry="7" fill="#2563EB"></rect>
+      <rect x="0" y="0" height="32" width="50" rx="7" ry="7" fill="#2F6F8F"></rect>
       <circle stroke="#ffffff" stroke-width="1.2" fill="none" cx="17" cy="14" r="3.5"></circle>
       <rect x="14" y="18" rx="1" ry="1" height="2.5" width="6" fill="#ffffff"></rect>
       <text text-anchor="middle" style="font-size: 11px; cursor:pointer;" font-weight="bold" fill="#ffffff" x="39" y="20">{children-count}</text>
@@ -125,7 +125,7 @@ export function registerTemplates() {
 
   OrgChart.templates.fichaTemplate.ripple = {
     radius: 15,
-    color: "#2563EB",
+    color: "#2F6F8F",
     rect: { x: 0, y: 0, width: 250, height: 110, rx: 15, ry: 15 },
   };
 
@@ -228,7 +228,7 @@ export function registerTemplates() {
   OrgChart.templates.groupCargoCompact = Object.assign({}, OrgChart.templates.fichaTemplate);
   OrgChart.templates.groupCargoCompact.size = [250, 110];
   OrgChart.templates.groupCargoCompact.node =
-    '<rect x="0" y="0" width="{w}" height="{h}" rx="6" ry="6" fill="url(#fichaGradient)" stroke="#BFDBFE"></rect>';
+    '<rect x="0" y="0" width="{w}" height="{h}" rx="6" ry="6" fill="url(#fichaGradient)" stroke="#C5DCE6"></rect>';
   OrgChart.templates.groupCargoCompact.img_0 = "";
   OrgChart.templates.groupCargoCompact.field_0 = "{val}";
   OrgChart.templates.groupCargoCompact.field_1 = "";
@@ -256,22 +256,22 @@ export function registerTemplates() {
   OrgChart.templates.group.miGlobo = "{val}";
   OrgChart.templates.group.counter =
     '<g transform="translate({cx}, {h})">' +
-    '<rect x="-25" y="-12" width="50" height="24" rx="12" ry="12" fill="#2563EB" stroke="#ffffff" stroke-width="2"></rect>' +
+    '<rect x="-25" y="-12" width="50" height="24" rx="12" ry="12" fill="#2F6F8F" stroke="#ffffff" stroke-width="2"></rect>' +
     '<svg x="-18" y="-8" width="16" height="16" viewBox="0 0 15 15" fill="#ffffff"><path d="' +
     PERSON_ICON_PATH +
     '"/></svg>' +
     '<text x="8" y="5" text-anchor="middle" fill="#ffffff" style="font-size: 11px; font-weight: bold;">{val}</text></g>';
 
   OrgChart.templates.orange = Object.assign({}, OrgChart.templates.ana);
-  OrgChart.templates.orange.link = '<path stroke-dasharray="5, 5" stroke="#2563EB" stroke-width="2" fill="none" d="{d}" />';
-  OrgChart.templates.orange.link_field_0 = '<text text-anchor="middle" fill="#2563EB" font-size="10px" x="{x}" y="{y}">{val}</text>';
+  OrgChart.templates.orange.link = '<path stroke-dasharray="5, 5" stroke="#2F6F8F" stroke-width="2" fill="none" d="{d}" />';
+  OrgChart.templates.orange.link_field_0 = '<text text-anchor="middle" fill="#2F6F8F" font-size="10px" x="{x}" y="{y}">{val}</text>';
 
   // --- Vista Cargo: template sin foto, texto a ancho completo ---
   OrgChart.templates.cargoTemplate = Object.assign({}, OrgChart.templates.fichaTemplate);
   OrgChart.templates.cargoTemplate.img_0 = "";
   OrgChart.templates.cargoTemplate.field_0 =
     '<foreignObject x="15" y="15" width="200" height="35">' +
-    '<div xmlns="http://www.w3.org/1999/xhtml" style="font-size: 16px; font-weight: bold; color: #2563EB; line-height: 1.2; height: auto; max-height: 34px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; text-align: left;">' +
+    '<div xmlns="http://www.w3.org/1999/xhtml" style="font-size: 16px; font-weight: bold; color: #2F6F8F; line-height: 1.2; height: auto; max-height: 34px; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; text-align: left;">' +
     "{val}</div></foreignObject>";
   OrgChart.templates.cargoTemplate.field_1 =
     '<foreignObject x="15" y="50" width="200" height="35">' +
@@ -359,7 +359,7 @@ const VARIANTES_SIN_NOMBRE = [
     // 3 líneas de 14px = 51px, caja de 54. Título 12..66, área 72..104:
     // 6px de separación y 6px de margen abajo.
     // título 8..66 (3 líneas de 16px = 58px), área 70..104. Nodo de 110.
-    campos: () => ({ field_0: tituloCargo(8, 58, "#2563EB"), field_1: "", field_2: areaCargo(70) }),
+    campos: () => ({ field_0: tituloCargo(8, 58, "#2F6F8F"), field_1: "", field_2: areaCargo(70) }),
   },
   {
     // vacante*: nodo 250x110, texto blanco centrado sobre gris oscuro. No
